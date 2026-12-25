@@ -146,3 +146,58 @@ export function rootSummary(tree) {
   }
   return out;
 }
+
+const VALUE = { p: 1, n: 3, b: 3, r: 5, q: 9, k: 0 };
+/** Material of `color` ("w"/"b") minus the other side, in pawns. */
+export function materialBalance(fen, color) {
+  let s = 0;
+  for (const ch of fen.split(" ")[0]) {
+    const v = VALUE[ch.toLowerCase()];
+    if (v !== undefined) s += (ch === ch.toUpperCase()) === (color === "w") ? v : -v;
+  }
+  return s;
+}
+
+const totalN = (byRating) => Object.values(byRating).reduce((t, s) => t + s.n, 0);
+
+/**
+ * Plan traits of a gambit from its tree, all from the gambit side's view:
+ * castleShort / castleLong = chance the gambit side castles that way within the tree (move shares as probabilities),
+ * sacrifice = material the gambit side is still down at the end of the most-played line (pawns), measured after
+ *   its own moves; the smaller of the last two such points, so a half-finished exchange at the cut-off doesn't count.
+ */
+export function gambitTraits(tree) {
+  const me = tree.side === "white" ? "w" : "b";
+  const start = new Chess();
+  for (const san of tree.root) start.move(san);
+  let castleShort = 0, castleLong = 0;
+  let level = new Map([[start.fen(), 1]]); // fen -> probability of reaching it; levels are not merged across depths
+  while (level.size) {
+    const next = new Map();
+    for (const [fen, p] of level) {
+      const moves = Object.entries(tree.positions[fenKey(fen)]?.moves ?? {});
+      const total = moves.reduce((t, [, m]) => t + totalN(m.byRating), 0);
+      if (!total) continue;
+      const myTurn = fen.split(" ")[1] === me;
+      for (const [san, m] of moves) {
+        const q = (p * totalN(m.byRating)) / total;
+        if (myTurn && san.startsWith("O-O-O")) castleLong += q;
+        else if (myTurn && san.startsWith("O-O")) castleShort += q;
+        const c = new Chess(fen);
+        c.move(san);
+        next.set(c.fen(), (next.get(c.fen()) ?? 0) + q);
+      }
+    }
+    level = next;
+  }
+  const deficits = [];
+  const c = new Chess(start.fen());
+  for (let i = 0; i < 40; i++) { // follows the most-played move until the tree ends
+    if (c.turn() !== me) deficits.push(Math.max(0, -materialBalance(c.fen(), me)));
+    const moves = Object.entries(tree.positions[fenKey(c.fen())]?.moves ?? {});
+    if (!moves.length) break;
+    c.move(moves.sort((a, b) => totalN(b[1].byRating) - totalN(a[1].byRating))[0][0]);
+  }
+  const sacrifice = deficits.length ? Math.min(...deficits.slice(-2)) : 0;
+  return { castleShort: round(castleShort), castleLong: round(castleLong), sacrifice };
+}

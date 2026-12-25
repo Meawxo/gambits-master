@@ -14,12 +14,14 @@ import { PromotionDialog, PROMOTION_DIALOG_RESULT_TYPE } from "cm-chessboard/src
 import { Chess, type Square } from "chess.js";
 import gambitList from "../data/gambit-list.json";
 import summary from "../data/gambit-summary.json";
-import { BUCKETS, bestGambits, fenKey, filterGambits, movesAt, nextRootMove, positionStat, seenCount, type Bucket, type Gambit, type GambitMeta, type Notes, type Progress, type Summary } from "./tree";
+import traitsData from "../data/gambit-traits.json";
+import { BUCKETS, bestGambits, fenKey, filterGambits, movesAt, nextRootMove, planMatches, positionStat, seenCount, type CastleFilter, type MaterialFilter, type Traits, type Bucket, type Gambit, type GambitMeta, type Notes, type Progress, type Summary } from "./tree";
 
 // Each gambit JSON becomes its own chunk, fetched only when opened.
 const loaders = import.meta.glob<Gambit>("../data/gambits/*.json", { import: "default" });
 const noteLoaders = import.meta.glob<Notes>("../data/notes/*.json", { import: "default" });
 const list = gambitList as GambitMeta[];
+const traits = traitsData as Record<string, Traits>;
 const MIN_N = 20; // below this a stat is shown dimmed (same as the pipeline's --min-n)
 const BEST_MIN_N = 100; // root games needed in a bucket before a gambit is ranked
 const LAST_MOVE = { class: "marker-last-move", slice: "markerSquare" };
@@ -175,11 +177,16 @@ function renderHistory() {
 }
 
 function renderPicker() {
-  const shown = filterGambits(list, ($("search") as HTMLInputElement).value, ($("family") as HTMLSelectElement).value, side);
+  const castle = ($("castle") as HTMLSelectElement).value as CastleFilter, material = ($("material") as HTMLSelectElement).value as MaterialFilter;
+  const shown = filterGambits(list, ($("search") as HTMLInputElement).value, ($("family") as HTMLSelectElement).value, side)
+    .filter((g) => planMatches(traits[g.id], castle, material));
   if (!shown.length) return $("picker").replaceChildren(h("li", { className: "empty" }, "No gambits found."));
   $("picker").replaceChildren(...shown.map((g) => {
     const seen = progress[g.id]?.length;
-    return h("li", {}, h("button", { className: g.id === gambit?.id ? "current" : "", onclick: () => openGambit(g), "aria-current": g.id === gambit?.id ? "true" : "false" },
+    const t = traits[g.id];
+    const given = !t ? "" : t.sacrifice >= 3 ? `down ${t.sacrifice} pawns' worth (a piece or more)` : t.sacrifice === 2 ? "down 2 pawns' worth" : t.sacrifice ? "down 1 pawn" : "material back";
+    const title = t ? `First 10 moves after the gambit: castles kingside in ${pct(t.castleShort)} of games, queenside in ${pct(t.castleLong)}; main line: ${given}` : "";
+    return h("li", {}, h("button", { className: g.id === gambit?.id ? "current" : "", title, onclick: () => openGambit(g), "aria-current": g.id === gambit?.id ? "true" : "false" },
       g.name, h("small", {}, ` ${g.eco} · ${g.side}`),
       ...(seen ? [h("span", { className: "seen", title: `You have seen ${seen} positions of this gambit` }, `seen ${seen}`)] : [])));
   }));
@@ -210,7 +217,7 @@ async function openGambit(meta: GambitMeta) {
 $<HTMLSelectElement>("bucket").append(h("option", { value: "" }, "All ratings"), ...BUCKETS.map((b) => h("option", { value: b }, b)));
 $<HTMLSelectElement>("family").append(h("option", { value: "" }, "All families"), ...[...new Set(list.map((g) => g.family))].sort().map((f) => h("option", { value: f }, f)));
 $("bucket").onchange = () => (renderTree(), renderBest());
-$("family").onchange = $("search").oninput = renderPicker;
+$("family").onchange = $("castle").onchange = $("material").onchange = $("search").oninput = renderPicker;
 $("back").onclick = () => goTo(ply - 1);
 $("forward").onclick = () => goTo(ply + 1);
 $("first").onclick = () => goTo(0);

@@ -22,6 +22,20 @@
         </div>
         <input id="search" type="search" placeholder="Search gambits" aria-label="Search gambits" />
         <select id="family" aria-label="Opening family"></select>
+        <div class="row">
+          <select id="castle" aria-label="Castling plan">
+            <option value="">Any castling</option>
+            <option value="long">Castle queenside (0-0-0)</option>
+            <option value="short">Castle kingside (0-0)</option>
+          </select>
+          <select id="material" aria-label="Material you give">
+            <option value="">Any material</option>
+            <option value="0">Get it back</option>
+            <option value="1">1 pawn</option>
+            <option value="2">2 pawns' worth</option>
+            <option value="3">3+ pawns' worth (a piece)</option>
+          </select>
+        </div>
         <ul id="picker" class="card"></ul>
         <details class="card" open>
           <summary>Best gambits for your rating</summary>

@@ -1,6 +1,6 @@
 import { expect, test } from "vitest";
 import { Chess } from "chess.js";
-import { bucket, buildTree, countGame, family, fenKey, movetextToSans, pgnToSans, rootSummary } from "./lib.js";
+import { bucket, buildTree, countGame, family, fenKey, gambitTraits, materialBalance, movetextToSans, pgnToSans, rootSummary } from "./lib.js";
 
 test("fenKey drops move clocks", () => {
   expect(fenKey(new Chess().fen())).toBe("rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq -");
@@ -80,4 +80,30 @@ test("rootSummary merges root replies per bucket, weighted by games", () => {
     },
   };
   expect(rootSummary(tree)).toEqual({ "<1000": { n: 40, w: 0.75, d: 0, l: 0.25 }, "2200+": { n: 5, w: 0.4, d: 0.2, l: 0.4 } });
+});
+
+// Tiny hand-made tree: SAN line -> { move: games } at the position that line reaches.
+function fixtureTree(side, root, lines) {
+  const positions = {};
+  for (const [line, moves] of Object.entries(lines)) {
+    const c = new Chess();
+    for (const san of [...root, ...(line ? line.split(" ") : [])]) c.move(san);
+    positions[fenKey(c.fen())] = { moves: Object.fromEntries(Object.entries(moves).map(([san, n]) => [san, { byRating: { "<1000": { n, w: 0.5, d: 0, l: 0.5 } } }])) };
+  }
+  return { side, root, positions };
+}
+
+test("materialBalance counts pawns from one side's view", () => {
+  expect(materialBalance(new Chess().fen(), "w")).toBe(0);
+  const c = new Chess();
+  for (const san of ["e4", "d5", "exd5"]) c.move(san);
+  expect(materialBalance(c.fen(), "w")).toBe(1);
+  expect(materialBalance(c.fen(), "b")).toBe(-1);
+});
+
+test("gambitTraits: castling chance from move shares, sacrifice at the end of the main line", () => {
+  const italian = fixtureTree("white", ["e4", "e5", "Nf3", "Nc6", "Bc4", "Bc5"], { "": { "O-O": 30, d3: 10 }, d3: { Nf6: 10 }, "d3 Nf6": { "O-O": 5, Nc3: 5 } });
+  expect(gambitTraits(italian)).toMatchObject({ castleShort: 0.88, castleLong: 0, sacrifice: 0 }); // .75 + .25 * .5
+  const morra = fixtureTree("white", ["e4", "c5", "d4", "cxd4", "c3"], { "": { dxc3: 10 }, dxc3: { Nxc3: 10 } });
+  expect(gambitTraits(morra).sacrifice).toBe(1);
 });

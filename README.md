@@ -59,5 +59,5 @@ node scripts/pick-gambits.js     # data/gambit-list.json, checked against the TS
 curl -s https://database.lichess.org/standard/lichess_db_standard_rated_2026-11.pgn.zst \
   | zstd -dc | node scripts/aggregate-stats.js - --max-games 5000000   # data/raw/stats.json
 node scripts/build-tree.js --min-n 20   # data/gambits/<id>.json
-node scripts/summarize.js               # data/gambit-summary.json (best-for-rating view)
+node scripts/summarize.js               # data/gambit-summary.json (best-for-rating) + data/gambit-traits.json (plan filters)
 ```

@@ -73,6 +73,7 @@ Hand-written notes go in `data/notes/<id>.json`, keyed by FEN, so a script run n
 - [x] 24 more gambits (99 total), picked by games reaching each root in a ~110k-game sample; skipped non-gambits, sub-lines of existing trees and "Accepted" names. Stats re-aggregated from the same 5M games: existing roots keep their game counts; a few moves gained games through transpositions into newly tracked positions
 - [x] Dark three-column layout: gambit list (left), board with win-rate bar from game stats, not an engine (middle), coach notes bubble, move list and book moves (right)
 - [x] White/Black/All side filter; flip-board button; picker shows "seen N" instead of a ✓ that looked like a selection mark
+- [x] Plan filters: castling (0-0-0 / 0-0) and material given. `scripts/summarize.js` writes `data/gambit-traits.json` via `gambitTraits` (castling chance = move shares followed through the tree as probabilities; material = deficit still standing at the end of the most-played line). Cut-offs: 0-0-0 ≥ 5% of games, 0-0 ≥ 20%
 - [ ] Notes for the 24 new gambits
 - [ ] User test pass and fixes
 

@@ -1,6 +1,6 @@
 import { expect, test } from "vitest";
 import { Chess } from "chess.js";
-import { bestGambits, filterGambits, knightElbow, movesAt, nextRootMove, positionStat, seenCount, statFor, type Gambit } from "./tree";
+import { bestGambits, filterGambits, knightElbow, movesAt, planMatches, nextRootMove, positionStat, seenCount, statFor, type Gambit } from "./tree";
 import smithMorra from "../data/gambits/smith-morra.json";
 
 const meta = { eco: "X", side: "white" as const, root: [] };
@@ -83,4 +83,18 @@ test("knightElbow bends knight arrows along the long leg first", () => {
   expect(knightElbow("e5", "f7")).toBe("e7");
   expect(knightElbow("e2", "e4")).toBeNull();
   expect(knightElbow("c1", "g5")).toBeNull();
+});
+
+test("planMatches filters by castling chance and material given", () => {
+  const morra = { castleShort: 0.43, castleLong: 0, sacrifice: 1 };
+  const ryder = { castleShort: 0, castleLong: 0.2, sacrifice: 1 };
+  const muzio = { castleShort: 0.1, castleLong: 0, sacrifice: 3 };
+  expect(planMatches(morra, "short", "")).toBe(true);
+  expect(planMatches(morra, "long", "")).toBe(false);
+  expect(planMatches(ryder, "long", "1")).toBe(true);
+  expect(planMatches(muzio, "", "3")).toBe(true);
+  expect(planMatches({ ...muzio, sacrifice: 4 }, "", "3")).toBe(true); // "piece or more"
+  expect(planMatches(morra, "", "2")).toBe(false);
+  expect(planMatches(undefined, "", "")).toBe(true);
+  expect(planMatches(undefined, "long", "")).toBe(false);
 });

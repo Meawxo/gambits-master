@@ -85,3 +85,19 @@ export function knightElbow(from: string, to: string): string | null {
   if (!((a === 1 && b === 2) || (a === 2 && b === 1))) return null;
   return b === 2 ? from[0] + to[1] : to[0] + from[1];
 }
+
+/** Plan traits per gambit, from data/gambit-traits.json (written by scripts/summarize.js). */
+export type Traits = { castleShort: number; castleLong: number; sacrifice: number };
+export type CastleFilter = "" | "short" | "long";
+export type MaterialFilter = "" | "0" | "1" | "2" | "3";
+// Share of games where the gambit side castles that way within the tree. Long castling is rare in gambits, hence the lower bar.
+export const CASTLE_MIN = { short: 0.2, long: 0.05 };
+
+export function planMatches(t: Traits | undefined, castle: CastleFilter, material: MaterialFilter): boolean {
+  if (!castle && !material) return true;
+  if (!t) return false;
+  if (castle === "short" && t.castleShort < CASTLE_MIN.short) return false;
+  if (castle === "long" && t.castleLong < CASTLE_MIN.long) return false;
+  if (material === "3") return t.sacrifice >= 3;
+  return !material || t.sacrifice === +material;
+}
