@@ -12,5 +12,16 @@
     "arrows": [
       "g1f3"
     ]
+  },
+  "rnbqkbnr/pppp2pp/5p2/4P3/8/5N2/PPP1PPPP/RNBQKB1R b KQkq -": {
+    "line": "d4 e5 dxe5 f6 Nf3",
+    "text": "3.Nf3 develops first. After 3...fxe5 4.e4 material is level and White has the better centre and development; 3...Nc6 4.exf6 Nxf6 leaves Black a pawn down with some activity.",
+    "arrows": [
+      "e2e4"
+    ]
+  },
+  "rnbqk2r/pppp2pp/5n2/2b5/8/5N2/PPP1PPPP/RNBQKB1R w KQkq -": {
+    "line": "d4 e5 dxe5 f6 exf6 Nxf6 Nf3 Bc5",
+    "text": "Black aims the bishop at f2. 5.e3 blunts it, then Be2 or Bd3 and O-O; 5.Nc3 and 5.Bg5 also develop. White is a pawn up with a safe position."
   }
 }

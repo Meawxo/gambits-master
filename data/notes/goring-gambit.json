@@ -19,5 +19,19 @@
     "arrows": [
       "e4d5"
     ]
+  },
+  "r1bqkbnr/pppp1ppp/2n5/8/2B1P3/2p2N2/PP3PPP/RNBQK2R b KQkq -": {
+    "line": "e4 e5 Nf3 Nc6 d4 exd4 c3 dxc3 Bc4",
+    "text": "Double offer. 5...cxb2 6.Bxb2 gives White Danish-style play for two pawns; 5...d6 and 5...Nf6 decline the second pawn. 5...Bc5 runs into 6.Bxf7+ Kxf7 7.Qd5+ and Qxc5, so White gets the piece back.",
+    "arrows": [
+      "c3b2"
+    ]
+  },
+  "r1bqk1nr/pppp1ppp/2n5/8/1b2P3/2N2N2/PP3PPP/R1BQKB1R w KQkq -": {
+    "line": "e4 e5 Nf3 Nc6 d4 exd4 c3 dxc3 Nxc3 Bb4",
+    "text": "6.Bc4 is the main line. After 6...d6 7.O-O Bxc3 8.bxc3 White has two bishops and open lines for the pawn.",
+    "arrows": [
+      "f1c4"
+    ]
   }
 }

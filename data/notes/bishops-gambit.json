@@ -6,5 +6,13 @@
       "g8f6",
       "d7d5"
     ]
+  },
+  "r1bqk1nr/pppp1ppp/2n5/2b5/2B1Pp2/5N2/PPPP2PP/RNBQK2R w KQkq -": {
+    "line": "e4 e5 f4 exf4 Bc4 Nc6 Nf3 Bc5",
+    "text": "Black develops the bishop to c5 to make castling awkward for White. 5.d4 hits it: after 5...Bb6 White plays Bxf4 and O-O with active play, and 5...Bb4+ 6.c3 gains more time for White."
+  },
+  "r1bqkb1r/pppp1ppp/2n2n2/8/2B1Pp2/5N2/PPPP2PP/RNBQK2R w KQkq -": {
+    "line": "e4 e5 f4 exf4 Bc4 Nc6 Nf3 Nf6",
+    "text": "A King's Gambit with Bc4 and Nf3 both in. 5.Nc3, 5.d3 and 5.O-O are all normal. White wants d4 and Bxf4; Black may play ...Bb4 or ...d5 to free the game."
   }
 }

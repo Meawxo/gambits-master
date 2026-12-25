@@ -12,5 +12,16 @@
     "arrows": [
       "c2c3"
     ]
+  },
+  "r1bqkbnr/pp1p1ppp/2n1p3/8/4P3/2N2N2/PP3PPP/R1BQKB1R w KQkq -": {
+    "line": "e4 c5 d4 cxd4 Nf3 Nc6 c3 dxc3 Nxc3 e6",
+    "text": "This is now a Smith-Morra Gambit. 6.Bc4 is the standard move, followed by O-O, Qe2 and Rd1; Black replies 6...a6, 6...Bb4 or 6...Nf6.",
+    "arrows": [
+      "f1c4"
+    ]
+  },
+  "r1bqkbnr/pp1ppppp/2n5/8/2BpP3/5N2/PPP2PPP/RNBQK2R b KQkq -": {
+    "line": "e4 c5 d4 cxd4 Nf3 Nc6 Bc4",
+    "text": "4.Bc4 aims at f7 instead of regaining d4. Black is comfortable after 4...e6, blunting the bishop, or 4...Nf6, hitting e4."
   }
 }

@@ -13,5 +13,20 @@
       "c1f4",
       "g1f3"
     ]
+  },
+  "rnbqkb1r/pppp1ppp/5n2/3Pp3/2P5/8/PP2PPPP/RNBQKBNR b KQkq -": {
+    "line": "d4 Nf6 c4 e5 d5",
+    "text": "White declines by advancing. 3...Bc5 is the most common reply, aiming the bishop at f2; after 4.Nc3 or 4.e3 Black plays ...d6 and ...O-O with a Benoni-like game."
+  },
+  "rnbqkb1r/pppp1ppp/8/4P3/2P1n3/8/PP2PPPP/RNBQKBNR w KQkq -": {
+    "line": "d4 Nf6 c4 e5 dxe5 Ne4",
+    "text": "Fajarowicz: the knight jumps to e4 instead of g4. 4.Nf3, 4.a3 and 4.Qc2 are all good: White keeps the pawn and prepares to kick the knight. Black hopes for ...Bb4+ and ...Nc6 tricks; 4.Qc2 Bb4+ 5.Nd2 d5 is a typical sharp line.",
+    "arrows": [
+      "d1c2"
+    ]
+  },
+  "rnbqkb1r/pppp1ppp/5n2/8/2Pp4/2N5/PP2PPPP/R1BQKBNR w KQkq -": {
+    "line": "d4 Nf6 c4 e5 Nc3 exd4",
+    "text": "White let Black take on d4. 4.Qxd4 Nc6 5.Qd1 regains the pawn, and Black gets quick development in return for the tempo the queen loses."
   }
 }

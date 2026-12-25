@@ -12,5 +12,23 @@
     "arrows": [
       "g8f6"
     ]
+  },
+  "rnbqkbnr/ppp2ppp/8/3P4/3Np3/8/PPPP1PPP/RNBQKB1R b KQkq -": {
+    "line": "e4 e5 Nf3 d5 exd5 e4 Nd4",
+    "text": "The knight jumps to the centre. 4...Qxd5 regains the pawn; White then plays 5.c3 or 5.Nb3 and develops. Black's queen is active but can be chased later with Nc3.",
+    "arrows": [
+      "d8d5"
+    ]
+  },
+  "rnbqkb1r/ppp2ppp/5n2/3P4/4p3/5N2/PPPPQPPP/RNB1KB1R w KQkq -": {
+    "line": "e4 e5 Nf3 d5 exd5 e4 Qe2 Nf6",
+    "text": "5.d3 is the main line, hitting the pinned pawn; 5.Nc3 is a solid alternative. White aims to win the e4 pawn or open the e-file against Black's uncastled king.",
+    "arrows": [
+      "d2d3"
+    ]
+  },
+  "rnbqkbnr/ppp2ppp/8/3P4/4p3/8/PPPP1PPP/RNBQKBNR b KQkq -": {
+    "line": "e4 e5 Nf3 d5 exd5 e4 Ng1",
+    "text": "Retreating keeps the knight safe, and d3 or Nc3 can hit e4 later. After 4...Qxd5 5.Nc3 the queen is chased at once; 4...Nf6 develops first."
   }
 }

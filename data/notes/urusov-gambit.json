@@ -5,5 +5,12 @@
     "arrows": [
       "f6e4"
     ]
+  },
+  "r1bqkb1r/pppp1ppp/2n2n2/4P3/2Bp4/5N2/PPP2PPP/RNBQK2R b KQkq -": {
+    "line": "e4 e5 Bc4 Nf6 d4 exd4 Nf3 Nc6 e5",
+    "text": "This is now a Two Knights / Scotch Gambit position. 5...d5 6.Bb5 Ne4 7.Nxd4 is the main line, with roughly equal chances: Black's knight on e4 is active and White has space.",
+    "arrows": [
+      "d7d5"
+    ]
   }
 }

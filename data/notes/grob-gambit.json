@@ -13,5 +13,13 @@
     "arrows": [
       "c7c6"
     ]
+  },
+  "rnbqkbnr/pp2pppp/2p5/3p4/6P1/8/PPPPPPBP/RNBQK1NR w KQkq -": {
+    "line": "g4 d5 Bg2 c6",
+    "text": "Black supports d5, so ...Bxg4 is still a threat. White usually plays 3.h3 to keep the pawn, or 3.c4 to hit d5 at once."
+  },
+  "rnbqkbnr/ppp2ppp/8/3pp3/6P1/8/PPPPPPBP/RNBQK1NR w KQkq -": {
+    "line": "g4 d5 Bg2 e5",
+    "text": "Black takes the centre; g4 still hangs to ...Bxg4. After 3.c4 Black can play 3...dxc4 or 3...c6; 3.h3 keeps the pawn but is slow."
   }
 }

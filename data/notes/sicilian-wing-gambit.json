@@ -12,5 +12,16 @@
     "arrows": [
       "d7d5"
     ]
+  },
+  "rnbqkbnr/pp1ppppp/8/8/1p1PP3/8/P1P2PPP/RNBQKBNR b KQkq -": {
+    "line": "e4 c5 b4 cxb4 d4",
+    "text": "3.d4 builds a big centre. 3...d5 4.e5 gives a French-like structure where White has space for the pawn; 3...e6 and 3...d6 are solid.",
+    "arrows": [
+      "d7d5"
+    ]
+  },
+  "rnbqkbnr/pp1ppppp/8/8/4P3/p7/2PP1PPP/RNBQKBNR w KQkq -": {
+    "line": "e4 c5 b4 cxb4 a3 bxa3",
+    "text": "Black takes a second pawn. 4.Bxa3, 4.Nxa3 and 4.d4 all give White open queenside lines and quick development; Black should develop with ...d6, ...Nc6 and ...e6 rather than grab more."
   }
 }

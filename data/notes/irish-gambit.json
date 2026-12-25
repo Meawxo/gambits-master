@@ -5,5 +5,9 @@
     "arrows": [
       "c6e5"
     ]
+  },
+  "r1bqkbnr/pppp1ppp/8/4n3/4P3/8/PPPP1PPP/RNBQKB1R w KQkq -": {
+    "line": "e4 e5 Nf3 Nc6 Nxe5 Nxe5",
+    "text": "4.d4 is the main try (see the previous note). 4.Qh5 hits e5 and f7, but 4...Qe7 or 4...Ng6 holds everything."
   }
 }

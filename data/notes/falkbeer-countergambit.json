@@ -12,5 +12,26 @@
     "arrows": [
       "d2d3"
     ]
+  },
+  "rnbqkbnr/ppp2ppp/8/3P4/5p2/5N2/PPPP2PP/RNBQKB1R b KQkq -": {
+    "line": "e4 e5 f4 d5 exd5 exf4 Nf3",
+    "text": "A Modern-style King's Gambit Accepted. 4...Nf6 is the main line: Black wants ...Nxd5 and ...Bd6 to hold f4. 4...Qxd5 is common too, but 5.Nc3 gains a tempo on the queen. 4...Bg4 pins the knight.",
+    "arrows": [
+      "g8f6"
+    ]
+  },
+  "rnbqkbnr/ppp2ppp/8/3pp3/4PP2/5N2/PPPP2PP/RNBQKB1R b KQkq -": {
+    "line": "e4 e5 f4 d5 Nf3",
+    "text": "3.Nf3 avoids the main theory. 3...dxe4 4.Nxe5 gives a quiet game where White's knight is well placed. 3...exf4 4.exd5 transposes to the Modern Defence of the King's Gambit Accepted.",
+    "arrows": [
+      "d5e4"
+    ]
+  },
+  "rnb1kbnr/ppp2ppp/8/3qp3/5P2/8/PPPP2PP/RNBQKBNR w KQkq -": {
+    "line": "e4 e5 f4 d5 exd5 Qxd5",
+    "text": "Taking back with the queen brings it out early. 4.Nc3 gains time on it. 4.fxe5? is met by 4...Qxe5+, winning the pawn back with check.",
+    "arrows": [
+      "b1c3"
+    ]
   }
 }

@@ -5,5 +5,9 @@
     "arrows": [
       "e2e3"
     ]
+  },
+  "r1bqk2r/ppppnppp/2n5/2b1P3/8/2N2N2/PPP1PPPP/R1BQKB1R w KQkq -": {
+    "line": "d4 e5 dxe5 Nc6 Nf3 Bc5 Nc3 Nge7",
+    "text": "Black plans ...Ng6 to win e5 back. 5.Bf4 holds it, 5.Bg5 pins the knight to the queen, and 5.e3 prepares Bd3 and O-O. White should give e5 back only in return for development."
   }
 }

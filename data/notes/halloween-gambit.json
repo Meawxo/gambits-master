@@ -13,5 +13,12 @@
       "e5g6",
       "e5c6"
     ]
+  },
+  "r1bqkb1r/pppp1ppp/5nn1/4P3/3P4/2N5/PPP2PPP/R1BQKB1R b KQkq -": {
+    "line": "e4 e5 Nf3 Nc6 Nc3 Nf6 Nxe5 Nxe5 d4 Ng6 e5",
+    "text": "The f6 knight must move. 6...Ng8 keeps the piece; White then chases the g6 knight with h4-h5 or f4-f5 and develops with Bc4. Black should return a pawn with ...d6 to free the pieces.",
+    "arrows": [
+      "f6g8"
+    ]
   }
 }

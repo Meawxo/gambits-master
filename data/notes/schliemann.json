@@ -12,5 +12,16 @@
     "arrows": [
       "e1g1"
     ]
+  },
+  "r1bqkbnr/ppp3pp/2p5/4pp2/4P3/5N2/PPPP1PPP/RNBQK2R w KQkq -": {
+    "line": "e4 e5 Nf3 Nc6 Bb5 f5 Bxc6 dxc6",
+    "text": "Exchange line. 5.Nxe5 wins a pawn, but Black gets the bishop pair and quick play with ...fxe4 and ...Qd4 or ...Qg5. 5.exf5 and 5.d3 are calmer."
+  },
+  "r1bqkbnr/pppp2pp/2n5/1B2pP2/8/5N2/PPPP1PPP/RNBQK2R b KQkq -": {
+    "line": "e4 e5 Nf3 Nc6 Bb5 f5 exf5",
+    "text": "4...e4 hits the knight. 5.Qe2 pins the pawn so it cannot take on f3; after 5...Qe7 6.Bxc6 dxc6 7.Nd4 White's knight is well placed and f5 is still an extra pawn.",
+    "arrows": [
+      "d1e2"
+    ]
   }
 }

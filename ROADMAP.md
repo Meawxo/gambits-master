@@ -1,6 +1,6 @@
 # Roadmap
 
-Status: v1 released (Phase 4 done) at https://meawxo.github.io/gambits-master/
+Status: Phase 5 done (deeper notes); v1 live at https://meawxo.github.io/gambits-master/
 
 ## Phase 0: Decisions and setup ✅ (done 2026-12-25)
 - [x] `git init` (branch `main`), `.gitignore` excludes `data/raw/`
@@ -63,9 +63,14 @@ Hand-written notes go in `data/notes/<id>.json`, keyed by FEN, so a script run n
 - [x] Static hosting: GitHub Pages at https://meawxo.github.io/gambits-master/ via `.github/workflows/deploy.yml` (tests, builds and deploys on every push to `main`). Offline check passed on the live site
 - [x] `CREDITS.md` complete
 
+## Phase 5: Deeper notes ✅ (done 2026-12-25)
+- [x] Most-played gambits 16–45 (by game count): 3–6 notes each for the top 15, 2–4 for the next 15, placed on the most-played positions in each tree that had no note
+- [x] Urusov, Jerome, Mason-Keres: one more note each (their trees are larger through transpositions)
+- [x] The other 27 rare gambits keep 1 note: most of their trees are under 25 positions, so the root note covers what users see
+- Every move written in the new text is checked by `src/notes.test.ts`
+
 ## Later (after v1)
 - [x] Notes for all gambits (done 2026-12-25): the other 60 have 1–3 notes each (main idea, main lines, best replies, known traps), fewer than the top 15. `src/notes.test.ts` now also replays every move sequence written in note text and checks `+`/`#` marks with chess.js
-- [ ] Deepen notes for the 60 (more positions per gambit), most popular first
 - Capacitor/Tauri, only if app store builds are needed
 - Accounts and sync (the only reason to add a server)
 

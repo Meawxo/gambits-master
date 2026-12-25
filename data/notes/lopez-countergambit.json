@@ -5,5 +5,13 @@
     "arrows": [
       "d2d3"
     ]
+  },
+  "rnbqkbnr/ppp3pp/3p4/4pp2/2B1P3/3P1N2/PPP2PPP/RNBQK2R b KQkq -": {
+    "line": "e4 e5 Nf3 d6 Bc4 f5 d3",
+    "text": "4...Nf6 is natural. 4...f4 grabs space but hands White the e4 square, and 4...fxe4 5.dxe4 opens the diagonal toward Black's king."
+  },
+  "rn1qkbnr/ppp3pp/3p4/4pb2/2B5/5N2/PPPP1PPP/RNBQK2R w KQkq -": {
+    "line": "e4 e5 Nf3 d6 Bc4 f5 exf5 Bxf5",
+    "text": "5.d4 opens the centre; 5.d3 and 5.O-O are solid. With the a2-g8 diagonal open, Black must watch for Ng5 ideas against f7."
   }
 }

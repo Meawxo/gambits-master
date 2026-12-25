@@ -5,5 +5,9 @@
     "arrows": [
       "f2f3"
     ]
+  },
+  "rn1qkb1r/ppp1pppp/5n2/3P4/3P4/8/PPP1bPPP/RNBQK1NR w KQkq -": {
+    "line": "e4 d5 exd5 Nf6 d4 Bg4 Be2 Bxe2",
+    "text": "White takes back with 5.Qxe2 or 5.Nxe2, and Black regains the pawn with 5...Qxd5. Black has easy development and White's extra space is small."
   }
 }

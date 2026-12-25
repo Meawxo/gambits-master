@@ -20,5 +20,19 @@
     "arrows": [
       "a2a4"
     ]
+  },
+  "r1bqk1nr/pppp1ppp/2n5/b3p3/2B1P3/2P2N2/P2P1PPP/RNBQK2R w KQkq -": {
+    "line": "e4 e5 Nf3 Nc6 Bc4 Bc5 b4 Bxb4 c3 Ba5",
+    "text": "Main line. 6.d4 is the standard follow-up, met by 6...exd4 7.O-O or 6...d6 7.Qb3. 6.O-O and 6.Qb3 are also played.",
+    "arrows": [
+      "d2d4"
+    ]
+  },
+  "r1bqk1nr/pppp1ppp/2n5/2b1p3/2B1P3/2P2N2/P2P1PPP/RNBQK2R w KQkq -": {
+    "line": "e4 e5 Nf3 Nc6 Bc4 Bc5 b4 Bxb4 c3 Bc5",
+    "text": "5...Bc5 goes back to the active diagonal. 6.d4 exd4 7.O-O is the main line: White gives a second pawn for a big lead in development. 7.cxd4 Bb6 is the calmer option.",
+    "arrows": [
+      "d2d4"
+    ]
   }
 }

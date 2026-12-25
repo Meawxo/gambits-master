@@ -12,5 +12,19 @@
     "arrows": [
       "g1f3"
     ]
+  },
+  "rnbqkbnr/ppp2ppp/3p4/4P3/8/8/PPPPP1PP/RNBQKBNR w KQkq -": {
+    "line": "f4 e5 fxe5 d6",
+    "text": "Black opens the bishop's diagonal toward g3 and h2. 3.exd6 Bxd6 is the main line. White can also give the pawn back with 3.Nf3 dxe5 4.e4, a sound way to avoid the traps.",
+    "arrows": [
+      "e5d6"
+    ]
+  },
+  "rnbqk1nr/ppp2p1p/3b4/6p1/8/5N2/PPPPP1PP/RNBQKB1R w KQkq -": {
+    "line": "f4 e5 fxe5 d6 exd6 Bxd6 Nf3 g5",
+    "text": "Black throws in ...g5, aiming for ...g4 to chase the knight off f3. 5.d4 g4 6.Ne5 and 5.g3 g4 6.Nh4 are the main lines; White stays a pawn up but must keep the king safe.",
+    "arrows": [
+      "d2d4"
+    ]
   }
 }

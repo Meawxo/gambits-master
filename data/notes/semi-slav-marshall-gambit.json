@@ -5,5 +5,12 @@
     "arrows": [
       "d5e4"
     ]
+  },
+  "rnbqkbnr/pp3ppp/2p1p3/8/2PPN3/8/PP3PPP/R1BQKBNR b KQkq -": {
+    "line": "d4 d5 c4 e6 Nc3 c6 e4 dxe4 Nxe4",
+    "text": "5...Bb4+ is the main line (see the previous note). Quieter options are 5...Nf6 6.Nxf6+ Qxf6 and 5...Nd7.",
+    "arrows": [
+      "f8b4"
+    ]
   }
 }

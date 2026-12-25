@@ -5,5 +5,9 @@
     "arrows": [
       "d5e4"
     ]
+  },
+  "rnbqkb1r/ppp2ppp/4pn2/8/2PPp3/2N5/PP3PPP/R1BQKBNR w KQkq -": {
+    "line": "e4 e6 d4 d5 c4 dxe4 Nc3 Nf6",
+    "text": "5.f3 exf3 6.Nxf3 is the Blackmar-Diemer approach, 5.Bg5 pins the knight first, and 5.Be3 holds d4. In all lines White has quick development for the pawn."
   }
 }

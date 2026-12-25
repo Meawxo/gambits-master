@@ -5,5 +5,9 @@
     "arrows": [
       "g5g4"
     ]
+  },
+  "rnbqkbnr/pppp1p1p/8/4N3/3PPpp1/8/PPP3PP/RNBQKB1R b KQkq -": {
+    "line": "e4 e5 f4 exf4 Nf3 g5 d4 g4 Ne5",
+    "text": "5...Qh4+ is the critical reply: after 6.g3 fxg3 the h-file opens and White's king is exposed. 5...d6 is calmer."
   }
 }

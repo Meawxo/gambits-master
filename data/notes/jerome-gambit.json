@@ -5,5 +5,12 @@
     "arrows": [
       "e8f7"
     ]
+  },
+  "r1bq2nr/pppp1kpp/8/2b1n3/3PP3/8/PPP2PPP/RNBQK2R b KQ -": {
+    "line": "e4 e5 Nf3 Nc6 Bc4 Bc5 Bxf7+ Kxf7 Nxe5+ Nxe5 d4",
+    "text": "d4 forks the bishop and the knight. Black is a piece up and should give some back calmly: 6...Bxd4 7.Qxd4 d6, then ...Nf6 and ...Re8 with the king tucked away on g8.",
+    "arrows": [
+      "c5d4"
+    ]
   }
 }

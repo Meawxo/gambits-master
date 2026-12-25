@@ -5,5 +5,9 @@
     "arrows": [
       "c8f5"
     ]
+  },
+  "rn1qkb1r/ppp1pppp/5n2/5bB1/3Pp3/2N5/PPP2PPP/R2QKBNR w KQkq -": {
+    "line": "d4 d5 e4 dxe4 Nc3 Nf6 Bg5 Bf5",
+    "text": "5.f3, 5.Qe2 and 5.Bxf6 are the main tries. 5.Qe2 adds a second attacker to e4, and 5.f3 exf3 6.Nxf3 is the Blackmar-Diemer way."
   }
 }

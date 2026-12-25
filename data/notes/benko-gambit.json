@@ -12,5 +12,20 @@
     "arrows": [
       "b5a6"
     ]
+  },
+  "rn1qkb1r/3ppppp/b4n2/2pP4/8/2N5/PP2PPPP/R1BQKBNR b KQkq -": {
+    "line": "d4 Nf6 c4 c5 d5 b5 cxb5 a6 bxa6 Bxa6 Nc3",
+    "text": "Main Benko position. Black plays 6...d6, then ...g6, ...Bg7, ...O-O, ...Nbd7, ...Qa5 and rooks to a8 and b8. White usually fianchettoes with g3 and Bg2, or plays e4 and gives up castling after Bxf1 Kxf1.",
+    "arrows": [
+      "d7d6"
+    ]
+  },
+  "rnbqkb1r/p2ppppp/5n2/1ppP4/2P5/1P6/P3PPPP/RNBQKBNR b KQkq -": {
+    "line": "d4 Nf6 c4 c5 d5 b5 b3",
+    "text": "4.b3 declines and supports c4. 4...bxc4 5.bxc4 opens the b-file for Black; 4...g6 and 4...b4 keep the tension."
+  },
+  "rnbqkb1r/3ppp1p/P4np1/2pP4/8/8/PP2PPPP/RNBQKBNR w KQkq -": {
+    "line": "d4 Nf6 c4 c5 d5 b5 cxb5 a6 bxa6 g6",
+    "text": "Black delays taking on a6 and develops first, keeping the choice of ...Bxa6 or ...Nxa6. White plays Nc3, e4 or g3 and develops normally."
   }
 }
