@@ -17,3 +17,6 @@ declare module "cm-chessboard/src/extensions/arrows/Arrows.js" {
   export const Arrows: any;
   export const ARROW_TYPE: Record<string, { class: string }>;
 }
+declare module "cm-chessboard/src/lib/Svg.js" {
+  export const Svg: { addElement(parent: Element, name: string, attrs?: Record<string, string | number>): SVGElement };
+}

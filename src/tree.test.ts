@@ -1,6 +1,6 @@
 import { expect, test } from "vitest";
 import { Chess } from "chess.js";
-import { bestGambits, filterGambits, movesAt, nextRootMove, positionStat, seenCount, statFor, type Gambit } from "./tree";
+import { bestGambits, filterGambits, knightElbow, movesAt, nextRootMove, positionStat, seenCount, statFor, type Gambit } from "./tree";
 import smithMorra from "../data/gambits/smith-morra.json";
 
 const meta = { eco: "X", side: "white" as const, root: [] };
@@ -75,4 +75,12 @@ test("positionStat combines move rows weighted by games", () => {
   ];
   expect(positionStat(rows)).toEqual({ n: 40, w: 0.75, d: 0.25, l: 0 });
   expect(positionStat([])).toEqual({ n: 0, w: 0, d: 0, l: 0 });
+});
+
+test("knightElbow bends knight arrows along the long leg first", () => {
+  expect(knightElbow("g1", "f3")).toBe("g3"); // two up, then one left
+  expect(knightElbow("b8", "d7")).toBe("d8"); // two right, then one down
+  expect(knightElbow("e5", "f7")).toBe("e7");
+  expect(knightElbow("e2", "e4")).toBeNull();
+  expect(knightElbow("c1", "g5")).toBeNull();
 });

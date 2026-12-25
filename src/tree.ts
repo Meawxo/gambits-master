@@ -77,3 +77,11 @@ export type Progress = Record<string, string[]>;
 
 /** Book positions of a gambit the user has visited. */
 export const seenCount = (p: Progress, g: Gambit) => (p[g.id] ?? []).filter((k) => k in g.positions).length;
+
+/** Elbow square for an L-shaped knight arrow (long leg first), or null when from→to isn't a knight jump. */
+export function knightElbow(from: string, to: string): string | null {
+  const df = to.charCodeAt(0) - from.charCodeAt(0), dr = +to[1] - +from[1];
+  const a = Math.abs(df), b = Math.abs(dr);
+  if (!((a === 1 && b === 2) || (a === 2 && b === 1))) return null;
+  return b === 2 ? from[0] + to[1] : to[0] + from[1];
+}
