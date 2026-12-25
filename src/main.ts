@@ -13,7 +13,7 @@ import { PromotionDialog, PROMOTION_DIALOG_RESULT_TYPE } from "cm-chessboard/src
 import { Chess, type Square } from "chess.js";
 import gambitList from "../data/gambit-list.json";
 import summary from "../data/gambit-summary.json";
-import { BUCKETS, bestGambits, fenKey, filterGambits, movesAt, nextRootMove, seenCount, type Bucket, type Gambit, type GambitMeta, type Notes, type Progress, type Summary } from "./tree";
+import { BUCKETS, bestGambits, fenKey, filterGambits, movesAt, nextRootMove, positionStat, seenCount, type Bucket, type Gambit, type GambitMeta, type Notes, type Progress, type Summary } from "./tree";
 
 // Each gambit JSON becomes its own chunk, fetched only when opened.
 const loaders = import.meta.glob<Gambit>("../data/gambits/*.json", { import: "default" });
@@ -96,11 +96,34 @@ function render() {
   const note = notes[fenKey(chess.fen())];
   board.removeArrows();
   for (const a of note?.arrows ?? []) board.addArrow(ARROW_TYPE.default, a.slice(0, 2), a.slice(2));
-  $("notes").replaceChildren(...(note ? [h("p", {}, note.text)] : []));
+  $("notes").replaceChildren(h("p", note ? {} : { className: "muted" }, note?.text ?? coachFallback()));
   recordSeen();
   renderTree();
   renderHistory();
 }
+
+function coachFallback() {
+  if (!gambit) return "Pick a gambit from the gambit list to start.";
+  if (!(fenKey(chess.fen()) in gambit.positions)) return "This position is out of book. Use ◀ to go back to the gambit tree.";
+  return "No note for this position yet. The table shows what players chose here.";
+}
+
+/** Bar beside the board: the gambit side's score (win + half draw) from games through this position. */
+function renderWinBar(rows: ReturnType<typeof movesAt>) {
+  const bar = $("winbar");
+  const s = rows && positionStat(rows);
+  const black = gambit?.side === "black";
+  bar.classList.toggle("black", black);
+  bar.classList.toggle("empty", !s?.n);
+  const score = s?.n ? s.w + s.d / 2 : 0.5;
+  (bar.querySelector(".fill") as HTMLElement).style.height = pct(score);
+  bar.querySelector(".label")!.textContent = s?.n ? pct(score) : "";
+  bar.title = s?.n ? `${gambit!.side === "white" ? "White" : "Black"} scores ${pct(score)} from ${s.n} games here (not an engine)` : "No game data here";
+}
+
+let side: "" | "white" | "black" = "";
+const TOP_ROWS = 8; // book moves shown before "Show all"
+let showAll = false;
 
 function recordSeen() {
   const k = fenKey(chess.fen());
@@ -109,15 +132,17 @@ function recordSeen() {
   if (seen.includes(k)) return;
   seen.push(k);
   try { localStorage.setItem(PROGRESS_KEY, JSON.stringify(progress)); } catch { /* storage full or blocked: progress is a nice-to-have */ }
+  renderPicker();
 }
 
 function renderTree() {
   const out = $("tree");
   out.replaceChildren();
-  if (!gambit) return out.append(h("p", { className: "hint" }, "Pick a gambit to start."));
+  if (!gambit) return renderWinBar(null), out.append(h("p", { className: "hint" }, "Pick a gambit to start."));
   const bucket = ($("bucket") as HTMLSelectElement).value as Bucket | "";
   const next = nextRootMove(sans.slice(0, ply), gambit.root);
   const rows = movesAt(gambit, chess.fen(), bucket || null);
+  renderWinBar(rows);
   if (next) return out.append(h("p", { className: "hint" }, "Gambit line continues: ", h("button", { className: "san", onclick: () => (play(next), render()) }, next)));
   out.append(h("p", { className: "hint" }, `Seen ${seenCount(progress, gambit)} of ${Object.keys(gambit.positions).length} book positions`));
   if (!rows) return out.append(h("p", { className: "oob" }, "Out of book"));
@@ -126,7 +151,7 @@ function renderTree() {
   out.append(
     h("table", {},
       h("thead", {}, h("tr", {}, h("th", {}, "Move"), h("th", {}, "Games"), h("th", {}, `${side} wins`))),
-      h("tbody", {}, ...rows.map((r) =>
+      h("tbody", {}, ...rows.slice(0, showAll ? rows.length : TOP_ROWS).map((r) =>
         h("tr", { className: r.n < MIN_N ? "few" : "", title: `${r.n} games · W ${pct(r.w)} D ${pct(r.d)} L ${pct(r.l)} (${side}'s view)` },
           h("td", {}, h("button", { className: "san", onclick: () => (play(r.san), render()) }, r.san)),
           h("td", {}, `${pct(r.share)} (${r.n})`),
@@ -134,6 +159,8 @@ function renderTree() {
         ))),
     ),
   );
+  if (rows.length > TOP_ROWS) out.append(h("button", { className: "more", onclick: () => ((showAll = !showAll), renderTree()) },
+    showAll ? "Show fewer" : `Show all ${rows.length} moves`));
 }
 
 function renderHistory() {
@@ -147,9 +174,14 @@ function renderHistory() {
 }
 
 function renderPicker() {
-  const shown = filterGambits(list, ($("search") as HTMLInputElement).value, ($("family") as HTMLSelectElement).value);
-  $("picker").replaceChildren(...shown.map((g) =>
-    h("li", {}, h("button", { className: g.id === gambit?.id ? "current" : "", onclick: () => openGambit(g) }, progress[g.id] ? "✓ " : "", g.name, h("small", {}, ` ${g.eco} · ${g.side}`)))));
+  const shown = filterGambits(list, ($("search") as HTMLInputElement).value, ($("family") as HTMLSelectElement).value, side);
+  if (!shown.length) return $("picker").replaceChildren(h("li", { className: "empty" }, "No gambits found."));
+  $("picker").replaceChildren(...shown.map((g) => {
+    const seen = progress[g.id]?.length;
+    return h("li", {}, h("button", { className: g.id === gambit?.id ? "current" : "", onclick: () => openGambit(g), "aria-current": g.id === gambit?.id ? "true" : "false" },
+      g.name, h("small", {}, ` ${g.eco} · ${g.side}`),
+      ...(seen ? [h("span", { className: "seen", title: `You have seen ${seen} positions of this gambit` }, `seen ${seen}`)] : [])));
+  }));
 }
 
 function renderBest() {
@@ -157,7 +189,7 @@ function renderBest() {
   const top = bestGambits(list, summary as Summary, bucket || null, BEST_MIN_N).slice(0, 10);
   $("best").replaceChildren(...top.map((g) =>
     h("li", {}, h("button", { onclick: () => openGambit(g), title: `${g.n} games · W ${pct(g.w)} D ${pct(g.d)} L ${pct(g.l)}` },
-      `${pct(g.score)} `, g.name, h("small", {}, ` ${g.side}`)))));
+      h("span", { className: "score" }, pct(g.score)), h("span", {}, g.name, h("small", {}, ` ${g.side}`))))));
 }
 
 async function openGambit(meta: GambitMeta) {
@@ -168,8 +200,10 @@ async function openGambit(meta: GambitMeta) {
   ply = sans.length;
   board.setOrientation(gambit.side === "white" ? COLOR.white : COLOR.black);
   $("title").textContent = `${gambit.name} (${gambit.eco})`;
-  render(); // records the root as seen first, so the picker shows the check mark
+  render(); // records the root as seen first, so the picker shows the seen count
   renderPicker();
+  // Phones stack the list under the board: jump back up to the board after picking.
+  if (matchMedia("(max-width: 760px)").matches) scrollTo({ top: 0, behavior: "smooth" });
 }
 
 $<HTMLSelectElement>("bucket").append(h("option", { value: "" }, "All ratings"), ...BUCKETS.map((b) => h("option", { value: b }, b)));
@@ -178,6 +212,14 @@ $("bucket").onchange = () => (renderTree(), renderBest());
 $("family").onchange = $("search").oninput = renderPicker;
 $("back").onclick = () => goTo(ply - 1);
 $("forward").onclick = () => goTo(ply + 1);
+$("first").onclick = () => goTo(0);
+$("last").onclick = () => goTo(sans.length);
+$("flip").onclick = () => board.setOrientation(board.getOrientation() === COLOR.white ? COLOR.black : COLOR.white);
+for (const b of document.querySelectorAll<HTMLButtonElement>(".seg button")) b.onclick = () => {
+  side = b.dataset.side as typeof side;
+  for (const x of document.querySelectorAll(".seg button")) x.setAttribute("aria-pressed", String(x === b));
+  renderPicker();
+};
 document.addEventListener("keydown", (e) => {
   if (e.target instanceof HTMLInputElement) return;
   if (e.key === "ArrowLeft") goTo(ply - 1);

@@ -35,15 +35,23 @@ export function movesAt(g: Gambit, fen: string, bucket: Bucket | null): MoveRow[
   return rows;
 }
 
+/** All games through a position (its book moves combined), from the gambit side's view. */
+export function positionStat(rows: MoveRow[]): Stat {
+  const n = rows.reduce((t, r) => t + r.n, 0);
+  const avg = (k: "w" | "d" | "l") => (n ? rows.reduce((t, r) => t + r[k] * r.n, 0) / n : 0);
+  return { n, w: avg("w"), d: avg("d"), l: avg("l") };
+}
+
 /** Next gambit move while the played line is still a prefix of the root, else null. */
 export function nextRootMove(played: string[], root: string[]): string | null {
   if (played.length >= root.length) return null;
   return played.every((san, i) => san === root[i]) ? root[played.length] : null;
 }
 
-export function filterGambits<T extends GambitMeta>(list: T[], query: string, family: string): T[] {
+/** Filter by name search, opening family and side ("" = any). */
+export function filterGambits<T extends GambitMeta>(list: T[], query: string, family: string, side: "" | "white" | "black" = ""): T[] {
   const q = query.trim().toLowerCase();
-  return list.filter((g) => (!family || g.family === family) && (!q || g.name.toLowerCase().includes(q)));
+  return list.filter((g) => (!family || g.family === family) && (!side || g.side === side) && (!q || g.name.toLowerCase().includes(q)));
 }
 
 export type Summary = Record<string, Partial<Record<Bucket, Stat>>>;

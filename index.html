@@ -6,33 +6,58 @@
     <title>Gambits Master</title>
     <link rel="manifest" href="/manifest.webmanifest" />
     <link rel="icon" href="/icon.svg" type="image/svg+xml" />
-    <meta name="theme-color" content="#769656" />
+    <meta name="theme-color" content="#262421" />
   </head>
   <body>
-    <aside class="side">
-      <h1>Gambits Master</h1>
-      <label>Rating <select id="bucket"></select></label>
-      <input id="search" type="search" placeholder="Search gambits" aria-label="Search gambits" />
-      <select id="family" aria-label="Opening family"></select>
-      <ul id="picker"></ul>
-      <details open>
-        <summary>Best gambits for your rating</summary>
-        <ol id="best"></ol>
-      </details>
+    <aside class="panel gambits">
+      <header class="panel-head">
+        <h1>Gambits Master</h1>
+        <select id="bucket" aria-label="Rating range"></select>
+      </header>
+      <div class="scroll">
+        <div class="seg" role="group" aria-label="Side">
+          <button data-side="" aria-pressed="true">All</button>
+          <button data-side="white" aria-pressed="false">White</button>
+          <button data-side="black" aria-pressed="false">Black</button>
+        </div>
+        <input id="search" type="search" placeholder="Search gambits" aria-label="Search gambits" />
+        <select id="family" aria-label="Opening family"></select>
+        <ul id="picker" class="card"></ul>
+        <details class="card" open>
+          <summary>Best gambits for your rating</summary>
+          <ol id="best"></ol>
+        </details>
+      </div>
     </aside>
-    <main>
-      <h2 id="title">No gambit selected</h2>
-      <div id="board"></div>
-      <div class="nav">
-        <button id="back" aria-label="Previous move">◀</button>
-        <button id="forward" aria-label="Next move">▶</button>
+    <main class="stage">
+      <h2 id="title">Pick a gambit</h2>
+      <div class="board-wrap">
+        <div id="winbar" class="winbar" role="img" aria-label="Win rate from games">
+          <div class="fill"></div>
+          <span class="label"></span>
+        </div>
+        <div id="board"></div>
       </div>
     </main>
-    <aside class="side">
-      <section id="notes" class="notes" aria-live="polite"></section>
-      <section id="tree" aria-live="polite"></section>
-      <h3>Moves</h3>
-      <div id="history"></div>
+    <aside class="panel study">
+      <div class="scroll">
+        <div class="coach">
+          <div class="avatar" aria-hidden="true">♞</div>
+          <div id="notes" class="bubble" aria-live="polite"></div>
+        </div>
+        <section class="card">
+          <h3>Moves</h3>
+          <div id="history"></div>
+        </section>
+        <section id="tree" class="card" aria-live="polite"></section>
+      </div>
+      <footer class="nav">
+        <button id="first" aria-label="Start of line">⏮</button>
+        <button id="back" aria-label="Previous move">◀</button>
+        <button id="forward" aria-label="Next move">▶</button>
+        <button id="last" aria-label="End of line">⏭</button>
+        <button id="flip" aria-label="Flip board" title="Flip board">⇅</button>
+      </footer>
     </aside>
     <script type="module" src="/src/main.ts"></script>
   </body>

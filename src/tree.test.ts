@@ -1,6 +1,6 @@
 import { expect, test } from "vitest";
 import { Chess } from "chess.js";
-import { bestGambits, filterGambits, movesAt, nextRootMove, seenCount, statFor, type Gambit } from "./tree";
+import { bestGambits, filterGambits, movesAt, nextRootMove, positionStat, seenCount, statFor, type Gambit } from "./tree";
 import smithMorra from "../data/gambits/smith-morra.json";
 
 const meta = { eco: "X", side: "white" as const, root: [] };
@@ -46,6 +46,9 @@ test("filterGambits by name and family", () => {
   expect(filterGambits(list, " king", "").map((x) => x.id)).toEqual(["a"]);
   expect(filterGambits(list, "", "1.d4 other").map((x) => x.id)).toEqual(["b"]);
   expect(filterGambits(list, "gambit", "").length).toBe(2);
+  const sided = [{ ...list[0], side: "white" as const }, { ...list[1], side: "black" as const }];
+  expect(filterGambits(sided, "", "", "black").map((x) => x.id)).toEqual(["b"]);
+  expect(filterGambits(sided, "", "", "").length).toBe(2);
 });
 
 test("bestGambits ranks by score in the bucket and drops thin samples", () => {
@@ -63,4 +66,13 @@ test("seenCount counts only visited book positions", () => {
   const k = "8/8/8/8/8/8/8/K6k w - -";
   expect(seenCount({ t: [k, "not/in/book w - -"] }, g)).toBe(1);
   expect(seenCount({}, g)).toBe(0);
+});
+
+test("positionStat combines move rows weighted by games", () => {
+  const rows = [
+    { san: "a", n: 30, w: 1, d: 0, l: 0, share: 0.75 },
+    { san: "b", n: 10, w: 0, d: 1, l: 0, share: 0.25 },
+  ];
+  expect(positionStat(rows)).toEqual({ n: 40, w: 0.75, d: 0.25, l: 0 });
+  expect(positionStat([])).toEqual({ n: 0, w: 0, d: 0, l: 0 });
 });

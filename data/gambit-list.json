@@ -1117,5 +1117,350 @@
    "Nxe5",
    "d4"
   ]
+ },
+ {
+  "id": "busch-gass-gambit",
+  "name": "King's Pawn Game: Busch-Gass Gambit",
+  "eco": "C40",
+  "family": "1.e4 e5",
+  "side": "black",
+  "root": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Bc5"
+  ]
+ },
+ {
+  "id": "ross-gambit",
+  "name": "Zukertort Opening: Ross Gambit",
+  "eco": "A04",
+  "family": "Flank",
+  "side": "black",
+  "root": [
+   "Nf3",
+   "e5"
+  ]
+ },
+ {
+  "id": "steinitz-countergambit",
+  "name": "Queen's Pawn Game: Accelerated London System, Steinitz Countergambit",
+  "eco": "D00",
+  "family": "1.d4 d5",
+  "side": "black",
+  "root": [
+   "d4",
+   "d5",
+   "Bf4",
+   "c5"
+  ]
+ },
+ {
+  "id": "duras-gambit",
+  "name": "Duras Gambit",
+  "eco": "B00",
+  "family": "1.e4 other",
+  "side": "black",
+  "root": [
+   "e4",
+   "f5"
+  ]
+ },
+ {
+  "id": "vienna-max-lange-gambit",
+  "name": "Vienna Gambit, with Max Lange Defense",
+  "eco": "C25",
+  "family": "1.e4 e5",
+  "side": "white",
+  "root": [
+   "e4",
+   "e5",
+   "Nc3",
+   "Nc6",
+   "f4"
+  ]
+ },
+ {
+  "id": "kiddie-countergambit",
+  "name": "King's Pawn Game: Wayward Queen Attack, Kiddie Countergambit",
+  "eco": "C20",
+  "family": "1.e4 e5",
+  "side": "black",
+  "root": [
+   "e4",
+   "e5",
+   "Qh5",
+   "Nf6"
+  ]
+ },
+ {
+  "id": "italian-rosentreter-gambit",
+  "name": "Italian Game: Rosentreter Gambit",
+  "eco": "C50",
+  "family": "1.e4 e5",
+  "side": "white",
+  "root": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Bc5",
+   "d4"
+  ]
+ },
+ {
+  "id": "greco-gambit",
+  "name": "Italian Game: Classical Variation, Greco Gambit, Traditional Line",
+  "eco": "C54",
+  "family": "1.e4 e5",
+  "side": "white",
+  "root": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Bc5",
+   "c3",
+   "Nf6",
+   "d4",
+   "exd4",
+   "cxd4"
+  ]
+ },
+ {
+  "id": "omega-gambit",
+  "name": "Indian Defense: Omega Gambit",
+  "eco": "A45",
+  "family": "1.d4 other",
+  "side": "white",
+  "root": [
+   "d4",
+   "Nf6",
+   "e4"
+  ]
+ },
+ {
+  "id": "french-marshall-gambit",
+  "name": "French Defense: Marshall Gambit",
+  "eco": "C10",
+  "family": "1.e4 other",
+  "side": "black",
+  "root": [
+   "e4",
+   "e6",
+   "d4",
+   "d5",
+   "Nc3",
+   "c5"
+  ]
+ },
+ {
+  "id": "bishops-ponziani-gambit",
+  "name": "Bishop's Opening: Ponziani Gambit",
+  "eco": "C24",
+  "family": "1.e4 e5",
+  "side": "white",
+  "root": [
+   "e4",
+   "e5",
+   "Bc4",
+   "Nf6",
+   "d4"
+  ]
+ },
+ {
+  "id": "von-der-lasa-gambit",
+  "name": "Center Game: von der Lasa Gambit",
+  "eco": "C21",
+  "family": "1.e4 e5",
+  "side": "white",
+  "root": [
+   "e4",
+   "e5",
+   "d4",
+   "exd4",
+   "Bc4"
+  ]
+ },
+ {
+  "id": "chigorin-irish-gambit",
+  "name": "Queen's Pawn Game: Chigorin Variation, Irish Gambit",
+  "eco": "D00",
+  "family": "1.d4 d5",
+  "side": "black",
+  "root": [
+   "d4",
+   "d5",
+   "Nc3",
+   "c5"
+  ]
+ },
+ {
+  "id": "beyer-gambit",
+  "name": "King's Pawn Game: Beyer Gambit",
+  "eco": "C20",
+  "family": "1.e4 e5",
+  "side": "black",
+  "root": [
+   "e4",
+   "e5",
+   "d4",
+   "d5"
+  ]
+ },
+ {
+  "id": "halasz-mcdonnell-gambit",
+  "name": "Center Game: Halasz-McDonnell Gambit",
+  "eco": "C21",
+  "family": "1.e4 e5",
+  "side": "white",
+  "root": [
+   "e4",
+   "e5",
+   "d4",
+   "exd4",
+   "f4"
+  ]
+ },
+ {
+  "id": "leonhardt-gambit",
+  "name": "Scandinavian Defense: Main Line, Leonhardt Gambit",
+  "eco": "B01",
+  "family": "1.e4 other",
+  "side": "white",
+  "root": [
+   "e4",
+   "d5",
+   "exd5",
+   "Qxd5",
+   "Nc3",
+   "Qa5",
+   "b4"
+  ]
+ },
+ {
+  "id": "philidor-morphy-gambit",
+  "name": "Philidor Defense: Morphy Gambit",
+  "eco": "C41",
+  "family": "1.e4 e5",
+  "side": "white",
+  "root": [
+   "e4",
+   "e5",
+   "Nf3",
+   "d6",
+   "d4",
+   "exd4",
+   "Bc4"
+  ]
+ },
+ {
+  "id": "omaha-gambit",
+  "name": "Vienna Game: Omaha Gambit",
+  "eco": "C25",
+  "family": "1.e4 e5",
+  "side": "white",
+  "root": [
+   "e4",
+   "e5",
+   "Nc3",
+   "d6",
+   "f4"
+  ]
+ },
+ {
+  "id": "borg-gambit",
+  "name": "Borg Defense: Borg Gambit",
+  "eco": "A40",
+  "family": "1.d4 other",
+  "side": "black",
+  "root": [
+   "d4",
+   "g5"
+  ]
+ },
+ {
+  "id": "ponziani-steinitz-gambit",
+  "name": "Italian Game: Two Knights Defense, Ponziani-Steinitz Gambit",
+  "eco": "C57",
+  "family": "1.e4 e5",
+  "side": "black",
+  "root": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Nf6",
+   "Ng5",
+   "Nxe4"
+  ]
+ },
+ {
+  "id": "khan-gambit",
+  "name": "Bishop's Opening: Khan Gambit",
+  "eco": "C23",
+  "family": "1.e4 e5",
+  "side": "black",
+  "root": [
+   "e4",
+   "e5",
+   "Bc4",
+   "d5"
+  ]
+ },
+ {
+  "id": "italian-albin-gambit",
+  "name": "Italian Game: Classical Variation, Albin Gambit",
+  "eco": "C50",
+  "family": "1.e4 e5",
+  "side": "white",
+  "root": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Bc5",
+   "O-O",
+   "Nf6",
+   "c3"
+  ]
+ },
+ {
+  "id": "milner-barry-gambit",
+  "name": "French Defense: Advance Variation, Milner-Barry Gambit",
+  "eco": "C02",
+  "family": "1.e4 other",
+  "side": "white",
+  "root": [
+   "e4",
+   "e6",
+   "d4",
+   "d5",
+   "e5",
+   "c5",
+   "c3",
+   "Nc6",
+   "Nf3",
+   "Qb6",
+   "Bd3"
+  ]
+ },
+ {
+  "id": "hubsch-gambit",
+  "name": "Queen's Pawn Game: Hübsch Gambit",
+  "eco": "D00",
+  "family": "1.d4 other",
+  "side": "white",
+  "root": [
+   "d4",
+   "Nf6",
+   "Nc3",
+   "d5",
+   "e4"
+  ]
  }
 ]

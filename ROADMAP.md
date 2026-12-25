@@ -1,6 +1,6 @@
 # Roadmap
 
-Status: Phase 5 done (deeper notes); v1 live at https://meawxo.github.io/gambits-master/
+Status: Phase 6 in progress (more gambits, review-style UI); v1 live at https://meawxo.github.io/gambits-master/
 
 ## Phase 0: Decisions and setup ✅ (done 2026-12-25)
 - [x] `git init` (branch `main`), `.gitignore` excludes `data/raw/`
@@ -68,6 +68,13 @@ Hand-written notes go in `data/notes/<id>.json`, keyed by FEN, so a script run n
 - [x] Urusov, Jerome, Mason-Keres: one more note each (their trees are larger through transpositions)
 - [x] The other 27 rare gambits keep 1 note: most of their trees are under 25 positions, so the root note covers what users see
 - Every move written in the new text is checked by `src/notes.test.ts`
+
+## Phase 6: More gambits and review-style UI (in progress)
+- [x] 24 more gambits (99 total), picked by games reaching each root in a ~110k-game sample; skipped non-gambits, sub-lines of existing trees and "Accepted" names. Stats re-aggregated from the same 5M games: existing roots keep their game counts; a few moves gained games through transpositions into newly tracked positions
+- [x] Dark three-column layout: gambit list (left), board with win-rate bar from game stats, not an engine (middle), coach notes bubble, move list and book moves (right)
+- [x] White/Black/All side filter; flip-board button; picker shows "seen N" instead of a ✓ that looked like a selection mark
+- [ ] Notes for the 24 new gambits
+- [ ] User test pass and fixes
 
 ## Later (after v1)
 - [x] Notes for all gambits (done 2026-12-25): the other 60 have 1–3 notes each (main idea, main lines, best replies, known traps), fewer than the top 15. `src/notes.test.ts` now also replays every move sequence written in note text and checks `+`/`#` marks with chess.js

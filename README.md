@@ -9,7 +9,7 @@ A study tool for chess gambits. Pick a gambit, play through it on an interactive
 - **Study only, not a cheating tool:** all analysis is prepared in advance. No live engine, and no connection to games in progress.
 
 ## Features (v1)
-- 75 gambits with moves and rating stats; full notes for the top 10–15
+- 99 gambits with moves and rating stats; notes for the first 75 (deepest for the most played)
 - Interactive board with a Chess.com-like feel: green/cream board, legal-move dots, arrows, last-move highlights, drag and drop
 - Move history panel (two columns, click a move to jump back to it)
 - Search gambits by name
@@ -34,7 +34,7 @@ Pipeline: `Lichess files` → `scripts (run once)` → `data/*.json` → `bundle
 ## Starting gambit list
 - **White:** King's, Evans, Danish, Smith-Morra, Scotch, Göring, Queen's, Blackmar-Diemer, Vienna, Halloween, Wing (Sicilian), Halasz, Morphy (Sicilian)
 - **Black:** From's, Englund, Albin, Budapest, Benko, Stafford, Latvian, Elephant, Schliemann, Icelandic, Rousseau, Marshall (Sicilian)
-- Fill the rest (75 total) from the Lichess openings list (filter by "Gambit"); see `scripts/pick-gambits.js`
+- Fill the rest (99 total) from the Lichess openings list (filter by "Gambit"); see `scripts/pick-gambits.js`
 
 ## Decisions
 - Board library: `cm-chessboard` (MIT). `chessground` was rejected because it is GPL.

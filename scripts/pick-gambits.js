@@ -83,6 +83,32 @@ const PICKS = [
   ["maroczy-gambit", "Elephant Gambit: Maróczy Gambit", "1. e4 e5 2. Nf3 d5 3. exd5 Bd6"],
   ["bird-lasker-gambit", "Bird Opening: Lasker Gambit", "1. f4 e5 2. fxe5 f6"],
   ["schulze-muller-gambit", "King's Pawn Game: Schulze-Müller Gambit", "1. e4 e5 2. Nf3 Nc6 3. Nxe5 Nxe5 4. d4"],
+  // 76-99: most-played gambits not yet covered, ranked by games reaching the root in a ~110k-game
+  // sample of the 2026-11 dump. Skipped: non-gambits, sub-lines of the trees above, "Accepted" names.
+  ["busch-gass-gambit", "King's Pawn Game: Busch-Gass Gambit", "1. e4 e5 2. Nf3 Bc5"],
+  ["ross-gambit", "Zukertort Opening: Ross Gambit", "1. Nf3 e5"],
+  ["steinitz-countergambit", "Queen's Pawn Game: Accelerated London System, Steinitz Countergambit", "1. d4 d5 2. Bf4 c5"],
+  ["duras-gambit", "Duras Gambit", "1. e4 f5"],
+  ["vienna-max-lange-gambit", "Vienna Gambit, with Max Lange Defense", "1. e4 e5 2. Nc3 Nc6 3. f4"],
+  ["kiddie-countergambit", "King's Pawn Game: Wayward Queen Attack, Kiddie Countergambit", "1. e4 e5 2. Qh5 Nf6"],
+  ["italian-rosentreter-gambit", "Italian Game: Rosentreter Gambit", "1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. d4"],
+  ["greco-gambit", "Italian Game: Classical Variation, Greco Gambit, Traditional Line", "1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Nf6 5. d4 exd4 6. cxd4"],
+  ["omega-gambit", "Indian Defense: Omega Gambit", "1. d4 Nf6 2. e4"],
+  ["french-marshall-gambit", "French Defense: Marshall Gambit", "1. e4 e6 2. d4 d5 3. Nc3 c5"],
+  ["bishops-ponziani-gambit", "Bishop's Opening: Ponziani Gambit", "1. e4 e5 2. Bc4 Nf6 3. d4"],
+  ["von-der-lasa-gambit", "Center Game: von der Lasa Gambit", "1. e4 e5 2. d4 exd4 3. Bc4"],
+  ["chigorin-irish-gambit", "Queen's Pawn Game: Chigorin Variation, Irish Gambit", "1. d4 d5 2. Nc3 c5"],
+  ["beyer-gambit", "King's Pawn Game: Beyer Gambit", "1. e4 e5 2. d4 d5"],
+  ["halasz-mcdonnell-gambit", "Center Game: Halasz-McDonnell Gambit", "1. e4 e5 2. d4 exd4 3. f4"],
+  ["leonhardt-gambit", "Scandinavian Defense: Main Line, Leonhardt Gambit", "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qa5 4. b4"],
+  ["philidor-morphy-gambit", "Philidor Defense: Morphy Gambit", "1. e4 e5 2. Nf3 d6 3. d4 exd4 4. Bc4"],
+  ["omaha-gambit", "Vienna Game: Omaha Gambit", "1. e4 e5 2. Nc3 d6 3. f4"],
+  ["borg-gambit", "Borg Defense: Borg Gambit", "1. d4 g5"],
+  ["ponziani-steinitz-gambit", "Italian Game: Two Knights Defense, Ponziani-Steinitz Gambit", "1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. Ng5 Nxe4"],
+  ["khan-gambit", "Bishop's Opening: Khan Gambit", "1. e4 e5 2. Bc4 d5"],
+  ["italian-albin-gambit", "Italian Game: Classical Variation, Albin Gambit", "1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. O-O Nf6 5. c3"],
+  ["milner-barry-gambit", "French Defense: Advance Variation, Milner-Barry Gambit", "1. e4 e6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Nf3 Qb6 6. Bd3"],
+  ["hubsch-gambit", "Queen's Pawn Game: Hübsch Gambit", "1. d4 Nf6 2. Nc3 d5 3. e4"],
 ];
 
 const dir = new URL("../data/raw/openings/", import.meta.url);

@@ -1,34 +1,108 @@
-body { margin: 0; display: grid; grid-template-columns: 260px minmax(280px, 560px) 300px; gap: 1rem; padding: 1rem;
-  font: 15px/1.4 system-ui, sans-serif; background: #f4f2ea; color: #222; }
-@media (max-width: 1000px) { body { grid-template-columns: 1fr; } }
-h1 { font-size: 1.2rem; margin: 0 0 .5rem; }
-h2 { font-size: 1.05rem; margin: 0 0 .5rem; }
-h3 { font-size: .95rem; margin: 1rem 0 .25rem; }
-.side { display: flex; flex-direction: column; gap: .5rem; min-width: 0; }
-input, select { font: inherit; padding: .3rem; }
-button { font: inherit; cursor: pointer; }
-#picker { list-style: none; margin: 0; padding: 0; overflow-y: auto; max-height: 45vh; }
-#picker button { width: 100%; text-align: left; border: 0; background: none; padding: .3rem .4rem; border-radius: 4px; }
-#picker button:hover, #picker button.current { background: #dfe9df; }
-#picker small { color: #666; }
-.nav { display: flex; justify-content: center; gap: .5rem; margin-top: .5rem; }
+/* Dark review-style theme. Own palette; no third-party UI assets. */
+:root {
+  --bg: #2b2926; --panel: #211f1c; --card: #2f2c29; --line: #3d3a36;
+  --text: #ece9e4; --muted: #a29d96; --accent: #74a845; --accent-dark: #5b8a33;
+  --white-bar: #f2f0ec; --black-bar: #3a3835;
+}
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; display: grid; grid-template-columns: 300px minmax(300px, 1fr) 360px;
+  grid-template-areas: "gambits stage study"; gap: 1.25rem; align-items: start;
+  padding: 1.25rem; font: 15px/1.45 system-ui, sans-serif; background: var(--bg); color: var(--text); }
+h1 { font-size: 1.1rem; margin: 0; }
+h2 { font-size: 1.1rem; margin: 0 0 .6rem; }
+h3 { font-size: .8rem; margin: 0 0 .5rem; color: var(--muted); text-transform: uppercase; letter-spacing: .05em; }
+button { font: inherit; cursor: pointer; color: inherit; }
+input, select { font: inherit; color: var(--text); background: var(--card); border: 1px solid var(--line); border-radius: 6px; padding: .45rem .6rem; }
+input:focus, select:focus, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+
+/* Board column: win bar + board, as large as the viewport allows */
+.gambits { grid-area: gambits; } .stage { grid-area: stage; } .study { grid-area: study; }
+.stage { min-width: 0; display: flex; flex-direction: column; align-items: center; }
+.board-wrap { display: flex; gap: .5rem; width: min(100%, calc(100vh - 6rem)); }
+#board { flex: 1; min-width: 0; }
+.winbar { position: relative; width: 22px; border-radius: 4px; overflow: hidden; background: var(--black-bar); flex: none; }
+.winbar .fill { position: absolute; left: 0; right: 0; bottom: 0; height: 50%; background: var(--white-bar); transition: height .3s; }
+.winbar.black .fill { background: var(--black-bar); }
+.winbar.black { background: var(--white-bar); }
+.winbar .label { position: absolute; left: 0; right: 0; bottom: 4px; text-align: center; font-size: .65rem; font-weight: 700; color: #333; }
+.winbar.black .label { color: #eee; }
+.winbar.empty .fill { height: 50% !important; background: #6b6762; }
+
+/* Side panels: gambits (left), study (right) */
+.panel { background: var(--panel); border-radius: 10px; display: flex; flex-direction: column; min-height: 0;
+  height: calc(100vh - 2.5rem); position: sticky; top: 1.25rem; overflow: hidden; }
+.panel-head { display: flex; align-items: center; justify-content: space-between; gap: .5rem; padding: .8rem 1rem; border-bottom: 1px solid var(--line); }
+.scroll { flex: 1; overflow-y: auto; padding: 1rem; display: flex; flex-direction: column; gap: .8rem; }
+.scroll > * { flex: none; } /* sections keep their height; the panel scrolls instead */
+.seg { display: flex; background: var(--card); border-radius: 8px; padding: 3px; }
+.seg button { flex: 1; border: 0; background: none; padding: .4rem; border-radius: 6px; color: var(--muted); font-weight: 600; }
+.seg button[aria-pressed="true"] { background: var(--accent); color: #fff; }
+.card { background: var(--card); border-radius: 8px; padding: .8rem; margin: 0; }
+
+/* Coach bubble for notes */
+.coach { display: flex; gap: .6rem; align-items: flex-start; }
+.avatar { flex: none; width: 42px; height: 42px; border-radius: 50%; background: var(--accent); color: #fff;
+  display: grid; place-items: center; font-size: 1.5rem; }
+.bubble { position: relative; flex: 1; background: #f4f2ee; color: #222; border-radius: 10px; padding: .6rem .8rem; }
+.bubble::before { content: ""; position: absolute; left: -7px; top: 14px; border: 7px solid transparent; border-left: 0; border-right-color: #f4f2ee; }
+.bubble p { margin: 0; }
+.bubble .muted { color: #666; }
+
+/* Book moves table */
 table { border-collapse: collapse; width: 100%; }
-th, td { text-align: left; padding: .2rem .3rem; }
-tr.few { opacity: .5; }
-.san { border: 1px solid #ccc; background: #fff; border-radius: 4px; padding: .1rem .4rem; }
-.san:hover { background: #dfe9df; }
-.bar { display: inline-block; width: 50px; height: 8px; margin-right: .3rem; border: 1px solid #999;
-  background: linear-gradient(90deg, #fff 0 var(--w), #aaa var(--w) calc(var(--w) + var(--d)), #333 0); }
-.oob { font-weight: bold; color: #a33; }
-.hint { color: #555; }
-#history { display: grid; grid-template-columns: 2.5rem 1fr 1fr; gap: .2rem; align-items: center; }
-#history .num { color: #777; }
-#history .san { text-align: left; }
-#history .current { background: #4c946a; color: #fff; }
-#history .future { opacity: .5; }
-.cm-chessboard .markers .marker.marker-last-move { fill: #ffeb3b; opacity: .45; }
-#best { margin: .25rem 0 0; padding-left: 1.5rem; }
-#best button { border: 0; background: none; text-align: left; padding: .15rem .2rem; }
-#best button:hover { background: #dfe9df; }
-#best small { color: #666; }
-.notes:not(:empty) { background: #fffbe6; border-left: 4px solid #4c946a; padding: .1rem .6rem; border-radius: 4px; }
+th { text-align: left; font-size: .75rem; color: var(--muted); font-weight: 600; padding: 0 .3rem .3rem; }
+td { padding: .25rem .3rem; border-top: 1px solid var(--line); }
+tr.few { opacity: .45; }
+.san { border: 0; background: #3a3734; border-radius: 5px; padding: .2rem .55rem; font-weight: 600; }
+.san:hover { background: var(--accent-dark); }
+.bar { display: inline-block; vertical-align: middle; width: 56px; height: 8px; margin-right: .4rem; border-radius: 4px; overflow: hidden;
+  background: linear-gradient(90deg, var(--accent) 0 var(--w), #8d8a85 var(--w) calc(var(--w) + var(--d)), #555 0); }
+.more { margin-top: .5rem; width: 100%; background: none; border: 1px solid var(--line); border-radius: 6px; padding: .35rem; color: var(--muted); }
+.more:hover { color: var(--text); border-color: var(--accent); }
+.oob { font-weight: 700; color: #e07a5f; margin: 0; }
+.hint { color: var(--muted); margin: 0 0 .5rem; }
+
+/* Move list */
+#history { display: grid; grid-template-columns: 2.2rem 1fr 1fr; gap: .2rem; align-items: center; }
+#history .num { color: var(--muted); font-size: .85rem; }
+#history .san { text-align: left; background: none; }
+#history .san:hover { background: #3a3734; }
+#history .current { background: var(--accent) !important; color: #fff; }
+#history .future { opacity: .45; }
+
+/* Gambit picker */
+#picker { list-style: none; padding: .3rem; overflow-y: auto; max-height: 50vh; }
+#picker button, #best button { width: 100%; text-align: left; border: 0; background: none; padding: .4rem .5rem; border-radius: 6px; border-left: 3px solid transparent; }
+#picker button:hover, #best button:hover { background: #3a3734; }
+#picker button.current { background: #3a3734; border-left-color: var(--accent); font-weight: 600; }
+#picker small, #best small { color: var(--muted); font-weight: 400; }
+.seen { margin-left: .4rem; font-size: .7rem; color: var(--muted); font-weight: 400; background: #3a3734; border-radius: 8px; padding: 0 .4rem; white-space: nowrap; }
+#picker .empty { color: var(--muted); padding: .5rem; }
+summary { cursor: pointer; font-weight: 600; }
+#best { margin: .5rem 0 0; padding: 0; list-style: none; counter-reset: best; }
+#best li { counter-increment: best; }
+#best button { display: flex; gap: .5rem; align-items: baseline; }
+#best button::before { content: counter(best) "."; color: var(--muted); min-width: 1.4rem; }
+#best .score { color: var(--accent); font-weight: 700; min-width: 2.6rem; }
+
+/* Navigation */
+.nav { display: flex; gap: .4rem; padding: .7rem 1rem; border-top: 1px solid var(--line); }
+.nav button { flex: 1; background: #3a3734; border: 0; border-radius: 6px; padding: .6rem; font-size: 1.1rem; }
+.nav button:hover { background: var(--accent-dark); }
+
+.cm-chessboard .markers .marker.marker-last-move { fill: #f5e663; opacity: .5; }
+
+/* Medium windows: gambits left; board above the study panel on the right */
+@media (max-width: 1200px) {
+  body { grid-template-columns: 280px minmax(0, 1fr); grid-template-areas: "gambits stage" "gambits study"; }
+  .study { height: auto; position: static; }
+  .study .scroll { overflow: visible; }
+}
+/* Phones: board, then study, then gambits, all at natural height */
+@media (max-width: 760px) {
+  body { grid-template-columns: 1fr; grid-template-areas: "stage" "study" "gambits"; padding: .6rem; gap: .6rem; }
+  .board-wrap { width: 100%; }
+  .panel { height: auto; position: static; overflow: visible; }
+  .scroll { overflow: visible; }
+  .nav { position: sticky; bottom: 0; background: var(--panel); }
+}
