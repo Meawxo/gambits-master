@@ -9,7 +9,7 @@ import arrowsUrl from "cm-chessboard/assets/extensions/arrows/arrows.svg?url";
 import { Chessboard, FEN, INPUT_EVENT_TYPE, COLOR } from "cm-chessboard";
 import { Markers, MARKER_TYPE } from "cm-chessboard/src/extensions/markers/Markers.js";
 import { ARROW_TYPE } from "cm-chessboard/src/extensions/arrows/Arrows.js";
-import { KnightArrows } from "./knight-arrows";
+import { BoardArrows } from "./board-arrows";
 import { PromotionDialog, PROMOTION_DIALOG_RESULT_TYPE } from "cm-chessboard/src/extensions/promotion-dialog/PromotionDialog.js";
 import { Chess, type Square } from "chess.js";
 import gambitList from "../data/gambit-list.json";
@@ -47,7 +47,7 @@ let chess = new Chess();
 const board = new Chessboard($("board"), {
   position: FEN.start,
   style: { cssClass: "green", pieces: { file: piecesUrl } },
-  extensions: [{ class: Markers, props: { sprite: markersUrl, autoMarkers: MARKER_TYPE.frame } }, { class: KnightArrows, props: { sprite: arrowsUrl } }, { class: PromotionDialog }],
+  extensions: [{ class: Markers, props: { sprite: markersUrl, autoMarkers: MARKER_TYPE.frame } }, { class: BoardArrows, props: { sprite: arrowsUrl } }, { class: PromotionDialog }],
 });
 
 function play(san: string) {

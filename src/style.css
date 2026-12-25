@@ -107,3 +107,6 @@ summary { cursor: pointer; font-weight: 600; }
   .scroll { overflow: visible; }
   .nav { position: sticky; bottom: 0; background: var(--panel); }
 }
+.cm-chessboard .board-arrow { opacity: .8; pointer-events: none; }
+.cm-chessboard .board-arrow polyline { stroke: #f6a21a; }
+.cm-chessboard .board-arrow polygon { fill: #f6a21a; }
