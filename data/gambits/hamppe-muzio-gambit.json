@@ -1,0 +1,56 @@
+{
+ "id": "hamppe-muzio-gambit",
+ "name": "Vienna Game: Hamppe-Muzio Gambit",
+ "eco": "C25",
+ "family": "1.e4 e5",
+ "side": "white",
+ "root": [
+  "e4",
+  "e5",
+  "Nc3",
+  "Nc6",
+  "f4",
+  "exf4",
+  "Nf3",
+  "g5",
+  "Bc4",
+  "g4",
+  "O-O"
+ ],
+ "games": 26,
+ "positions": {
+  "r1bqkbnr/pppp1p1p/2n5/8/2B1Ppp1/2N2N2/PPPP2PP/R1BQ1RK1 b kq -": {
+   "moves": {
+    "gxf3": {
+     "byRating": {
+      "1400-1800": {
+       "n": 7,
+       "w": 0.57,
+       "d": 0,
+       "l": 0.43
+      },
+      "2200+": {
+       "n": 9,
+       "w": 0.33,
+       "d": 0.11,
+       "l": 0.56
+      },
+      "1800-2200": {
+       "n": 8,
+       "w": 0.5,
+       "d": 0,
+       "l": 0.5
+      }
+     }
+    }
+   }
+  },
+  "r1bqkbnr/pppp1p1p/2n5/8/2B1Pp2/2N2p2/PPPP2PP/R1BQ1RK1 w kq -": {
+   "moves": {}
+  }
+ },
+ "source": {
+  "games": 5000000,
+  "minN": 20
+ }
+}

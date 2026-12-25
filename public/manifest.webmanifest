@@ -1,0 +1,11 @@
+{
+  "name": "Gambits Master",
+  "short_name": "Gambits",
+  "description": "Study chess gambits with precomputed Lichess statistics. Works offline.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f0f0e0",
+  "theme_color": "#769656",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}

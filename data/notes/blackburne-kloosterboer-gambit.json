@@ -1,0 +1,17 @@
+{
+ "rnbqkbnr/pp2pppp/2p5/3P4/8/8/PPPP1PPP/RNBQKBNR w KQkq -": {
+  "line": "e4 d5 exd5 c6",
+  "text": "Black offers a pawn for fast development and open lines. After 3.dxc6 Nxc6 Black has easy piece play. White can avoid it with 3.d4 cxd5 or 3.Nc3 cxd5 4.d4, both Caro–Kann Exchange or Panov types.",
+  "arrows": [
+   "d2d4",
+   "b1c3"
+  ]
+ },
+ "r1bqkbnr/pp2pppp/2n5/8/8/8/PPPP1PPP/RNBQKBNR w KQkq -": {
+  "line": "e4 d5 exd5 c6 dxc6 Nxc6",
+  "text": "Black has quick development for the pawn: ...e5, ...Bc5, ...Nf6. White should develop with Nf3, Be2 or Bb5, castle, and be ready to give the pawn back to finish development.",
+  "arrows": [
+   "g1f3"
+  ]
+ }
+}

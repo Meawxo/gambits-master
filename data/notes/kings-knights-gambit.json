@@ -1,0 +1,38 @@
+{
+ "rnbqkbnr/pppp1ppp/8/8/4Pp2/5N2/PPPP2PP/RNBQKB1R b KQkq -": {
+  "line": "e4 e5 f4 exf4 Nf3",
+  "text": "3.Nf3 stops ...Qh4+ and prepares d4 and Bxf4. Black's main tries: 3...g5 (keep the pawn), 3...d6 (Fischer), 3...Nf6 (Schallop), 3...d5 (Modern) and 3...Nc6.",
+  "arrows": [
+   "d2d4"
+  ]
+ },
+ "rnbqkbnr/pppp1p1p/8/6p1/4Pp2/5N2/PPPP2PP/RNBQKB1R w KQkq -": {
+  "line": "e4 e5 f4 exf4 Nf3 g5",
+  "text": "Black holds the pawn with ...g5. 4.h4 breaks up the chain (4...g4 5.Ne5 is the Kieseritzky). 4.Bc4 aims at f7; 4.Bc4 g4 5.O-O is the Muzio, a piece sacrifice for a big attack.",
+  "arrows": [
+   "h2h4",
+   "f1c4"
+  ]
+ },
+ "rnbqkbnr/ppp2ppp/3p4/8/4Pp2/5N2/PPPP2PP/RNBQKB1R w KQkq -": {
+  "line": "e4 e5 f4 exf4 Nf3 d6",
+  "text": "Fischer Defense: ...d6 keeps the knight out of e5 before playing ...g5. Main line: 4.d4 g5 5.h4 g4 6.Ng1.",
+  "arrows": [
+   "d2d4"
+  ]
+ },
+ "rnbqkb1r/pppp1ppp/5n2/8/4Pp2/5N2/PPPP2PP/RNBQKB1R w KQkq -": {
+  "line": "e4 e5 f4 exf4 Nf3 Nf6",
+  "text": "Schallop Defense: Black attacks e4. 4.e5 Nh5 is the main line; the knight on h5 is out of play but guards f4. White builds with d4 and Be2 and tries to win f4 back.",
+  "arrows": [
+   "e4e5"
+  ]
+ },
+ "r1bqkbnr/pppp1ppp/2n5/8/4Pp2/5N2/PPPP2PP/RNBQKB1R w KQkq -": {
+  "line": "e4 e5 f4 exf4 Nf3 Nc6",
+  "text": "White's usual setup here: d4, Bxf4, Bc4 or Bd3, then castle and use the half-open f-file. Win the f4-pawn back before Black can hold it with ...g5.",
+  "arrows": [
+   "d2d4"
+  ]
+ }
+}

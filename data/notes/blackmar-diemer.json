@@ -1,0 +1,30 @@
+{
+ "rnbqkbnr/ppp1pppp/8/3p4/3PP3/8/PPP2PPP/RNBQKBNR b KQkq -": {
+  "line": "d4 d5 e4",
+  "text": "White gives the e-pawn for fast development and an open f-file. Main line: 2...dxe4 3.Nc3 Nf6 4.f3 exf3 5.Nxf3. Black can avoid it with 2...e6 (French) or 2...c6 (Caro–Kann).",
+  "arrows": [
+   "b1c3"
+  ]
+ },
+ "rnbqkb1r/ppp1pppp/5n2/8/3Pp3/2N2P2/PPP3PP/R1BQKBNR b KQkq -": {
+  "line": "d4 d5 e4 dxe4 Nc3 Nf6 f3",
+  "text": "The gambit proper. Accepting with 4...exf3 5.Nxf3 gives White a lead in development and the f-file. 4...e3 (O'Kelly) gives the pawn back to slow White down.",
+  "arrows": [
+   "g1f3"
+  ]
+ },
+ "rnbqkb1r/ppp1pppp/5n2/8/3P4/2N2N2/PPP3PP/R1BQKB1R b KQkq -": {
+  "line": "d4 d5 e4 dxe4 Nc3 Nf6 f3 exf3 Nxf3",
+  "text": "White's plan: Bd3, O-O, Qe1 and Qh4, and Ne5, all aimed at the black king. Black's solid setups: 5...e6 (Euwe), 5...g6 (Bogoljubov), 5...Bg4 (Teichmann), 5...Bf5 (Gunderam), 5...c6 (Ziegler).",
+  "arrows": [
+   "f1d3"
+  ]
+ },
+ "rnbqkbnr/ppp1pppp/8/8/3Pp3/5P2/PPP3PP/RNBQKBNR b KQkq -": {
+  "line": "d4 d5 e4 dxe4 f3",
+  "text": "3.f3 at once lets Black hit back with 3...e5!: after 4.dxe5 Qxd1+ 5.Kxd1 the queens are gone, White can't castle and the gambit has fizzled. 3.Nc3 first is more accurate.",
+  "arrows": [
+   "e7e5"
+  ]
+ }
+}

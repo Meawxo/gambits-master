@@ -1,0 +1,31 @@
+{
+ "rnbqkbnr/pppp1ppp/8/8/3pP3/2P5/PP3PPP/RNBQKBNR b KQkq -": {
+  "line": "e4 e5 d4 exd4 c3",
+  "text": "White offers one or two pawns for two bishops aimed at f7 and g7. After 3...dxc3 4.Bc4 cxb2 5.Bxb2 it is the full Danish. The calmest answer is 3...d5!, giving the pawn back at once.",
+  "arrows": [
+   "d7d5"
+  ]
+ },
+ "rnbqkbnr/pppp1ppp/8/8/2B1P3/8/PB3PPP/RN1QK1NR b KQkq -": {
+  "line": "e4 e5 d4 exd4 c3 dxc3 Bc4 cxb2 Bxb2",
+  "text": "Two pawns down, but both bishops rake the black king. Black should develop and give material back: 5...d5! 6.Bxd5 Nf6 7.Bxf7+ Kxf7 8.Qxd8 Bb4+ 9.Qd2 Bxd2+ 10.Nxd2 leads to an equal endgame (Schlechter Defense).",
+  "arrows": [
+   "d7d5"
+  ]
+ },
+ "rnbqkbnr/pppp1ppp/8/8/4P3/2N5/PP3PPP/R1BQKBNR b KQkq -": {
+  "line": "e4 e5 d4 exd4 c3 dxc3 Nxc3",
+  "text": "4.Nxc3: a one-pawn version, close to the Göring Gambit. White gets fast development (Bc4, Nf3, O-O, Qb3) in exchange for one pawn.",
+  "arrows": [
+   "f1c4",
+   "g1f3"
+  ]
+ },
+ "rnbqkbnr/ppp2ppp/8/3p4/3pP3/2P5/PP3PPP/RNBQKBNR w KQkq -": {
+  "line": "e4 e5 d4 exd4 c3 d5",
+  "text": "Black returns the pawn at once. 4.exd5 Qxd5 5.cxd4 is level; White has an isolated d-pawn but free piece play.",
+  "arrows": [
+   "e4d5"
+  ]
+ }
+}

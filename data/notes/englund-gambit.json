@@ -1,0 +1,30 @@
+{
+ "rnbqkbnr/pppp1ppp/8/4p3/3P4/8/PPP1PPPP/RNBQKBNR w KQkq -": {
+  "line": "d4 e5",
+  "text": "A dubious but tricky gambit for Black. After 2.dxe5 Black either wins e5 back with 2...Nc6 and ...Qe7, or gives more with 2...d6 (Hartlaub–Charlick). White is objectively better but must know the traps.",
+  "arrows": [
+   "d4e5"
+  ]
+ },
+ "r1bqkbnr/pppp1ppp/2n5/4P3/8/8/PPP1PPPP/RNBQKBNR w KQkq -": {
+  "line": "d4 e5 dxe5 Nc6",
+  "text": "Black plans ...Qe7 and ...Nxe5. 3.Nf3 guards e5 and is the main move.",
+  "arrows": [
+   "g1f3"
+  ]
+ },
+ "r1b1kbnr/ppppqppp/2n5/4P3/8/5N2/PPP1PPPP/RNBQKB1R w KQkq -": {
+  "line": "d4 e5 dxe5 Nc6 Nf3 Qe7",
+  "text": "The main trap line. Black wants ...Qb4+ to pick up b2. Safe for White: 4.Qd5 or 4.Nc3. The trap: 4.Bf4 Qb4+ 5.Bd2 Qxb2 6.Bc3?? Bb4! 7.Qd2 Bxc3 8.Qxc3 Qc1#.",
+  "arrows": [
+   "b1c3"
+  ]
+ },
+ "r1b1kbnr/pppp1ppp/2n5/4P3/8/2B2N2/PqP1PPPP/RN1QKB1R b KQkq -": {
+  "line": "d4 e5 dxe5 Nc6 Nf3 Qe7 Bf4 Qb4+ Bd2 Qxb2 Bc3",
+  "text": "White fell for it: 6...Bb4! pins the bishop to the queen. After 7.Qd2 Bxc3 8.Qxc3 Qc1# it is mate.",
+  "arrows": [
+   "f8b4"
+  ]
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "rnbqkbnr/ppp2ppp/3p4/4P3/8/8/PPP1PPPP/RNBQKBNR w KQkq -": {
+  "line": "d4 e5 dxe5 d6",
+  "text": "Black offers a pawn for open lines: after 3.exd6 Bxd6 Black is ahead in development and the bishop aims at h2. Dubious, but it scores well in fast games.",
+  "arrows": [
+   "e5d6"
+  ]
+ },
+ "rnbqk1nr/ppp2ppp/3b4/8/8/8/PPP1PPPP/RNBQKBNR w KQkq -": {
+  "line": "d4 e5 dxe5 d6 exd6 Bxd6",
+  "text": "White is a pawn up. Develop simply with Nf3, then g3 or e3, and castle; don't grab more. Black plays ...Nf6, ...O-O, ...Nc6 and hopes for attacks on the kingside.",
+  "arrows": [
+   "g1f3"
+  ]
+ },
+ "rnbqkbnr/ppp2ppp/3p4/4P3/8/5N2/PPP1PPPP/RNBQKB1R b KQkq -": {
+  "line": "d4 e5 dxe5 d6 Nf3",
+  "text": "3.Nf3 declines the extra pawn. Black usually plays 3...Nc6 to win e5 back. White can keep a small edge with exd6 or Bf4."
+ }
+}

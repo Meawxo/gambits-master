@@ -1,0 +1,35 @@
+{
+ "rnbqkbnr/pp1ppppp/8/8/3pP3/2P5/PP3PPP/RNBQKBNR b KQkq -": {
+  "line": "e4 c5 d4 cxd4 c3",
+  "text": "White gives a pawn for quick development: Nxc3, Nf3, Bc4, O-O, Qe2 and Rd1, with pressure on the d-file and f7. Declining with 3...Nf6 or 3...d5 is fine for Black; 3...d3 hands the pawn back.",
+  "arrows": [
+   "d4c3"
+  ]
+ },
+ "rnbqkbnr/pp1ppppp/8/8/4P3/2N5/PP3PPP/R1BQKBNR b KQkq -": {
+  "line": "e4 c5 d4 cxd4 c3 dxc3 Nxc3",
+  "text": "Main line. White's classic setup: Nf3, Bc4, O-O, Qe2 and Rd1. Black usually plays ...Nc6, ...d6, ...e6, ...Nf6, ...Be7 and ...a6, and must watch for Nd5 and e5 breaks.",
+  "arrows": [
+   "g1f3",
+   "f1c4"
+  ]
+ },
+ "r1b1kb1r/ppqp1ppp/2n1p3/8/2B1P1n1/2N2N2/PP2QPPP/R1B2RK1 w kq -": {
+  "line": "e4 c5 d4 cxd4 c3 dxc3 Nxc3 Nc6 Nf3 e6 Bc4 Qc7 O-O Nf6 Qe2 Ng4",
+  "text": "The Siberian Trap. Black threatens ...Nd4, hitting the queen and opening the c7–h2 diagonal. If 9.h3?? Nd4! 10.Nxd4 Qh2#."
+ },
+ "rnbqkb1r/pp1ppppp/5n2/8/3pP3/2P5/PP3PPP/RNBQKBNR w KQkq -": {
+  "line": "e4 c5 d4 cxd4 c3 Nf6",
+  "text": "3...Nf6 4.e5 Nd5 gives a c3 Sicilian (Alapin) type position. White takes on d4 next with a pawn or the queen.",
+  "arrows": [
+   "e4e5"
+  ]
+ },
+ "rnbqkbnr/pp1ppppp/8/8/4P3/2Pp4/PP3PPP/RNBQKBNR w KQkq -": {
+  "line": "e4 c5 d4 cxd4 c3 d3",
+  "text": "3...d3 gives the pawn back to avoid the gambit. 4.Bxd3 gives White an easy game with more space.",
+  "arrows": [
+   "f1d3"
+  ]
+ }
+}

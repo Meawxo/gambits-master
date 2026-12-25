@@ -1,0 +1,46 @@
+{
+ "rnbqkbnr/pppp1ppp/8/4p3/4PP2/8/PPPP2PP/RNBQKBNR b KQkq -": {
+  "line": "e4 e5 f4",
+  "text": "White offers the f-pawn to pull Black's e-pawn away, then wants d4 with a big centre and the f-file for the rook after castling. Black can accept (2...exf4), decline (2...Bc5, 2...d6, 2...Nc6) or hit back with 2...d5 (Falkbeer).",
+  "arrows": [
+   "d2d4",
+   "g1f3"
+  ]
+ },
+ "rnbqkbnr/pppp1ppp/8/8/4Pp2/8/PPPP2PP/RNBQKBNR w KQkq -": {
+  "line": "e4 e5 f4 exf4",
+  "text": "King's Gambit Accepted. 3.Nf3 is the main move: it stops ...Qh4+ and prepares d4. 3.Bc4 (Bishop's Gambit) allows ...Qh4+, but the king on f1 is safer than it looks.",
+  "arrows": [
+   "g1f3"
+  ]
+ },
+ "rnbqkbnr/pppp1p1p/8/6p1/4Pp2/5N2/PPPP2PP/RNBQKB1R w KQkq -": {
+  "line": "e4 e5 f4 exf4 Nf3 g5",
+  "text": "Black holds on to the pawn with ...g5. White attacks the pawn chain with 4.h4 (after 4...g4 5.Ne5 it is the Kieseritzky) or aims at f7 with 4.Bc4. After 4.Bc4 g4 5.O-O White gives up a whole knight for an attack (Muzio Gambit).",
+  "arrows": [
+   "h2h4",
+   "f1c4"
+  ]
+ },
+ "rnbqkbnr/ppp2ppp/3p4/8/4Pp2/5N2/PPPP2PP/RNBQKB1R w KQkq -": {
+  "line": "e4 e5 f4 exf4 Nf3 d6",
+  "text": "Fischer Defense: ...d6 takes e5 away from the knight and prepares ...g5. Main line: 4.d4 g5 5.h4 g4 6.Ng1, where the knight retreats and comes back later via e2.",
+  "arrows": [
+   "d2d4"
+  ]
+ },
+ "rnbqk1nr/pppp1ppp/8/2b1p3/4PP2/8/PPPP2PP/RNBQKBNR w KQkq -": {
+  "line": "e4 e5 f4 Bc5",
+  "text": "Declined with 2...Bc5: the bishop stops White from castling short. Don't take on e5: 3.fxe5?? Qh4+ 4.g3 Qxe4+ forks the king and the rook on h1. Play 3.Nf3 and then c3 and d4.",
+  "arrows": [
+   "g1f3"
+  ]
+ },
+ "rnbqkbnr/ppp2ppp/8/3pp3/4PP2/8/PPPP2PP/RNBQKBNR w KQkq -": {
+  "line": "e4 e5 f4 d5",
+  "text": "Falkbeer Countergambit. 3.exd5 is best. After 3...e4 Black has a cramping pawn; after 3...exf4 it is a normal King's Gambit Accepted with the d-pawns gone.",
+  "arrows": [
+   "e4d5"
+  ]
+ }
+}

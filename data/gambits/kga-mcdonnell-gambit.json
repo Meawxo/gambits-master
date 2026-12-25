@@ -1,0 +1,28 @@
+{
+ "id": "kga-mcdonnell-gambit",
+ "name": "King's Gambit Accepted: McDonnell Gambit",
+ "eco": "C37",
+ "family": "1.e4 e5",
+ "side": "white",
+ "root": [
+  "e4",
+  "e5",
+  "f4",
+  "exf4",
+  "Nf3",
+  "g5",
+  "Bc4",
+  "g4",
+  "Nc3"
+ ],
+ "games": 6,
+ "positions": {
+  "rnbqkbnr/pppp1p1p/8/8/2B1Ppp1/2N2N2/PPPP2PP/R1BQK2R b KQkq -": {
+   "moves": {}
+  }
+ },
+ "source": {
+  "games": 5000000,
+  "minN": 20
+ }
+}

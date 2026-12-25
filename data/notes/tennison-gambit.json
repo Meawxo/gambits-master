@@ -1,0 +1,27 @@
+{
+ "rnbqkbnr/ppp1pppp/8/3p4/4P3/5N2/PPPP1PPP/RNBQKB1R b KQkq -": {
+  "line": "e4 d5 Nf3",
+  "text": "White ignores the attack on e4. After 2...dxe4 the knight jumps to g5 to hit e4 and f7. Black can also decline calmly with 2...Nf6 or 2...e6."
+ },
+ "rnbqkbnr/ppp1pppp/8/8/4p3/5N2/PPPP1PPP/RNBQKB1R w KQkq -": {
+  "line": "e4 d5 Nf3 dxe4",
+  "text": "3.Ng5 is the main line: it attacks e4 and eyes f7. 3.Ne5 is the other try.",
+  "arrows": [
+   "f3g5"
+  ]
+ },
+ "rnbqkb1r/ppp1pppp/5n2/6N1/4p3/8/PPPP1PPP/RNBQKB1R w KQkq -": {
+  "line": "e4 d5 Nf3 dxe4 Ng5 Nf6",
+  "text": "4.d3 opens lines: after 4...exd3 5.Bxd3 White is ahead in development, with the bishop aimed at h7 and the knight at f7.",
+  "arrows": [
+   "d2d3"
+  ]
+ },
+ "rnbqkb1r/ppp1ppp1/5n1p/6N1/8/3B4/PPP2PPP/RNBQK2R w KQkq -": {
+  "line": "e4 d5 Nf3 dxe4 Ng5 Nf6 d3 exd3 Bxd3 h6",
+  "text": "The classic trap: 6.Nxf7! Kxf7 7.Bg6+! Kxg6 8.Qxd8 wins the queen, because the d-file is open after ...dxe4.",
+  "arrows": [
+   "g5f7"
+  ]
+ }
+}

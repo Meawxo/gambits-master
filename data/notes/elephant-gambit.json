@@ -1,0 +1,38 @@
+{
+ "rnbqkbnr/ppp2ppp/8/3pp3/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq -": {
+  "line": "e4 e5 Nf3 d5",
+  "text": "Black hits e4 at once. Objectively dubious. Best for White is 3.exd5: after 3...e4 4.Qe2 pins the e-pawn; after 3...Qxd5 4.Nc3 gains time on the queen. 3.Nxe5 is also good.",
+  "arrows": [
+   "e4d5"
+  ]
+ },
+ "rnbqkbnr/ppp2ppp/8/3P4/4p3/5N2/PPPP1PPP/RNBQKB1R w KQkq -": {
+  "line": "e4 e5 Nf3 d5 exd5 e4",
+  "text": "4.Qe2! pins the e4-pawn to the black king. After 4...Nf6 5.d3 White wins the pawn or keeps an extra one.",
+  "arrows": [
+   "d1e2"
+  ]
+ },
+ "rnb1kbnr/ppp2ppp/8/3qp3/8/5N2/PPPP1PPP/RNBQKB1R w KQkq -": {
+  "line": "e4 e5 Nf3 d5 exd5 Qxd5",
+  "text": "Black is simply a pawn down. 4.Nc3 hits the queen, and White gets ahead in development.",
+  "arrows": [
+   "b1c3"
+  ]
+ },
+ "rnbqkbnr/ppp2ppp/8/4N3/4p3/8/PPPP1PPP/RNBQKB1R w KQkq -": {
+  "line": "e4 e5 Nf3 d5 Nxe5 dxe4",
+  "text": "4.Bc4 aims at f7: the threat is Nxf7, forking the queen and the rook. Black must deal with it (4...Qg5 or 4...Be6).",
+  "arrows": [
+   "f1c4",
+   "e5f7"
+  ]
+ },
+ "rnbqk1nr/ppp2ppp/3b4/3pN3/4P3/8/PPPP1PPP/RNBQKB1R w KQkq -": {
+  "line": "e4 e5 Nf3 d5 Nxe5 Bd6",
+  "text": "4.d4 is simple and good: a strong centre and quick development. Don't rush to take more pawns.",
+  "arrows": [
+   "d2d4"
+  ]
+ }
+}

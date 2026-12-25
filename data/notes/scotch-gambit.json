@@ -1,0 +1,20 @@
+{
+ "r1bqkbnr/pppp1ppp/2n5/8/2BpP3/5N2/PPP2PPP/RNBQK2R b KQkq -": {
+  "line": "e4 e5 Nf3 Nc6 d4 exd4 Bc4",
+  "text": "White leaves d4 alone and develops quickly with pressure on f7. Black's main replies: 4...Nf6 (Two Knights lines), 4...Bc5 (often Italian lines after c3) and 4...Be7."
+ },
+ "r1bqkb1r/pppp1ppp/2n2n2/8/2BpP3/5N2/PPP2PPP/RNBQK2R w KQkq -": {
+  "line": "e4 e5 Nf3 Nc6 d4 exd4 Bc4 Nf6",
+  "text": "5.e5 is the sharp line: 5...d5! is best, and after 6.Bb5 Ne4 7.Nxd4 the position is balanced. 5.O-O is the other main move (Max Lange Attack after 5...Bc5 6.e5).",
+  "arrows": [
+   "e4e5"
+  ]
+ },
+ "r1bqk1nr/pppp1ppp/2n5/2b5/2BpP3/5N2/PPP2PPP/RNBQK2R w KQkq -": {
+  "line": "e4 e5 Nf3 Nc6 d4 exd4 Bc4 Bc5",
+  "text": "5.c3 offers a second pawn. 5...Nf6 6.cxd4 Bb4+ reaches the main line of the Giuoco Piano; 5...dxc3 gives White a lead in development for two pawns.",
+  "arrows": [
+   "c2c3"
+  ]
+ }
+}

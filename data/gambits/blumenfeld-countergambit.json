@@ -1,0 +1,27 @@
+{
+ "id": "blumenfeld-countergambit",
+ "name": "Blumenfeld Countergambit",
+ "eco": "E10",
+ "family": "1.d4 other",
+ "side": "black",
+ "root": [
+  "d4",
+  "Nf6",
+  "c4",
+  "e6",
+  "Nf3",
+  "c5",
+  "d5",
+  "b5"
+ ],
+ "games": 29,
+ "positions": {
+  "rnbqkb1r/p2p1ppp/4pn2/1ppP4/2P5/5N2/PP2PPPP/RNBQKB1R w KQkq -": {
+   "moves": {}
+  }
+ },
+ "source": {
+  "games": 5000000,
+  "minN": 20
+ }
+}

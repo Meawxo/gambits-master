@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gambits Master</title>
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+    <meta name="theme-color" content="#769656" />
+  </head>
+  <body>
+    <aside class="side">
+      <h1>Gambits Master</h1>
+      <label>Rating <select id="bucket"></select></label>
+      <input id="search" type="search" placeholder="Search gambits" aria-label="Search gambits" />
+      <select id="family" aria-label="Opening family"></select>
+      <ul id="picker"></ul>
+      <details open>
+        <summary>Best gambits for your rating</summary>
+        <ol id="best"></ol>
+      </details>
+    </aside>
+    <main>
+      <h2 id="title">No gambit selected</h2>
+      <div id="board"></div>
+      <div class="nav">
+        <button id="back" aria-label="Previous move">◀</button>
+        <button id="forward" aria-label="Next move">▶</button>
+      </div>
+    </main>
+    <aside class="side">
+      <section id="notes" class="notes" aria-live="polite"></section>
+      <section id="tree" aria-live="polite"></section>
+      <h3>Moves</h3>
+      <div id="history"></div>
+    </aside>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
