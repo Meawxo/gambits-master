@@ -1,0 +1,16 @@
+{
+  "rnbqkbnr/pp1ppppp/8/8/3pP3/5N2/PPP2PPP/RNBQKB1R b KQkq -": {
+    "line": "e4 c5 d4 cxd4 Nf3",
+    "text": "After 3...Nc6 4.Nxd4 it is a normal Open Sicilian. The gambit tries are 4.c3, when 4...dxc3 5.Nxc3 is a Smith-Morra, and 4.Bc4 aiming at f7: answer with ...e6 and ...Nf6.",
+    "arrows": [
+      "b8c6"
+    ]
+  },
+  "rnbqkbnr/pp1p1ppp/8/4p3/3pP3/5N2/PPP2PPP/RNBQKB1R w KQkq -": {
+    "line": "e4 c5 d4 cxd4 Nf3 e5",
+    "text": "3...e5 holds the pawn but loosens d5. 4.c3 is the gambit follow-up. Do not grab with 4.Nxe5? because 4...Qa5+ forks the king and the knight.",
+    "arrows": [
+      "c2c3"
+    ]
+  }
+}

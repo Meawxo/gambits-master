@@ -1,0 +1,9 @@
+{
+  "rnbqkbnr/ppp3pp/3p4/4pp2/2B1P3/5N2/PPPP1PPP/RNBQK2R w KQkq -": {
+    "line": "e4 e5 Nf3 d6 Bc4 f5",
+    "text": "A Philidor with an early ...f5. 4.d3 keeps e4 solid, and 4.exf5 Bxf5 opens the a2-g8 diagonal toward g8; either way Black's king is a little loose. Black should finish development with ...Nf6, ...Be7 and ...O-O quickly.",
+    "arrows": [
+      "d2d3"
+    ]
+  }
+}

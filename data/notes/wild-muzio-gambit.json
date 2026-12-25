@@ -1,0 +1,9 @@
+{
+  "rnbqkbnr/pppp1p1p/8/8/2B1Ppp1/5N2/PPPP2PP/RNBQ1RK1 b kq -": {
+    "line": "e4 e5 f4 exf4 Nf3 g5 Bc4 g4 O-O",
+    "text": "Muzio Gambit: White gives the knight for a huge lead in development. After 5...gxf3 6.Qxf3 everything aims at f7; Black's best defence is 6...Qf6, offering a queen trade, and with accurate play Black is fine. Declining with 5...d5 is also sound.",
+    "arrows": [
+      "g4f3"
+    ]
+  }
+}

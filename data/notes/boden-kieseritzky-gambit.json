@@ -1,0 +1,9 @@
+{
+  "rnbqkb1r/pppp1ppp/8/4p3/2B1n3/2N2N2/PPPP1PPP/R1BQK2R b KQkq -": {
+    "line": "e4 e5 Nf3 Nf6 Bc4 Nxe4 Nc3",
+    "text": "Boden-Kieseritzky Gambit (Petrov): White gives e4 for quick development. After 4...Nxc3 5.dxc3 White has open lines and fast play against f7; 5...f6 holds e5 and is Black's main defence.",
+    "arrows": [
+      "e4c3"
+    ]
+  }
+}

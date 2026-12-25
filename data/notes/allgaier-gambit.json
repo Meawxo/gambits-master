@@ -1,0 +1,9 @@
+{
+  "rnbqkbnr/pppp1p1p/8/6N1/4PppP/8/PPPP2P1/RNBQKB1R b KQkq -": {
+    "line": "e4 e5 f4 exf4 Nf3 g5 h4 g4 Ng5",
+    "text": "Allgaier Gambit: the knight on g5 is lost after 5...h6 6.Nxf7 Kxf7, so White gives a knight for a pawn and an exposed king. The attack with d4, Bxf4 and Bc4+ is dangerous, but with accurate defence Black is better.",
+    "arrows": [
+      "h7h6"
+    ]
+  }
+}

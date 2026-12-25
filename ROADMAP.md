@@ -64,7 +64,8 @@ Hand-written notes go in `data/notes/<id>.json`, keyed by FEN, so a script run n
 - [x] `CREDITS.md` complete
 
 ## Later (after v1)
-- Notes for all gambits
+- [x] Notes for all gambits (done 2026-12-25): the other 60 have 1–3 notes each (main idea, main lines, best replies, known traps), fewer than the top 15. `src/notes.test.ts` now also replays every move sequence written in note text and checks `+`/`#` marks with chess.js
+- [ ] Deepen notes for the 60 (more positions per gambit), most popular first
 - Capacitor/Tauri, only if app store builds are needed
 - Accounts and sync (the only reason to add a server)
 

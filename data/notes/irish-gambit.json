@@ -1,0 +1,9 @@
+{
+  "r1bqkbnr/pppp1ppp/2n5/4N3/4P3/8/PPPP1PPP/RNBQKB1R b KQkq -": {
+    "line": "e4 e5 Nf3 Nc6 Nxe5",
+    "text": "Irish (Chicago) Gambit: White gives a knight for a pawn and the centre. After 3...Nxe5 4.d4 Nc6 5.d5 Ne5 6.f4 Ng6 White chases the knight, but Black is simply a piece up. Develop with ...Bc5 or ...Bb4+ and castle.",
+    "arrows": [
+      "c6e5"
+    ]
+  }
+}

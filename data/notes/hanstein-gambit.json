@@ -1,0 +1,9 @@
+{
+  "rnbqk1nr/pppp1pbp/8/6p1/2B1Pp2/5N2/PPPP2PP/RNBQ1RK1 b kq -": {
+    "line": "e4 e5 f4 exf4 Nf3 g5 Bc4 Bg7 O-O",
+    "text": "Hanstein Gambit: White castles first, then plays d4, c3 and g3 to break the pawn chain. Black holds with 5...d6 6.d4 h6, a sound classical setup, then ...Nc6 and ...Nge7.",
+    "arrows": [
+      "d7d6"
+    ]
+  }
+}

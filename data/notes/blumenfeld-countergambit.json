@@ -1,0 +1,9 @@
+{
+  "rnbqkb1r/p2p1ppp/4pn2/1ppP4/2P5/5N2/PP2PPPP/RNBQKB1R w KQkq -": {
+    "line": "d4 Nf6 c4 e6 Nf3 c5 d5 b5",
+    "text": "Blumenfeld Countergambit: Black gives the b-pawn for a big pawn centre. After 5.dxe6 fxe6 6.cxb5 d5 Black's centre pawns on d5 and e6 control the board. 5.Bg5 is the most respected reply.",
+    "arrows": [
+      "c1g5"
+    ]
+  }
+}

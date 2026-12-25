@@ -1,0 +1,9 @@
+{
+  "rn1qkb1r/ppp1pppp/5n2/3P4/3P2b1/8/PPP2PPP/RNBQKBNR w KQkq -": {
+    "line": "e4 d5 exd5 Nf6 d4 Bg4",
+    "text": "Black develops the bishop with tempo instead of taking back on d5. 4.Be2 Bxe2 5.Qxe2 Qxd5 gives the pawn back with easy play for Black. The critical try is 4.f3 Bf5 5.Bb5+ or 5.c4, keeping the pawn; Black then gets quick development with ...Nbd7, ...e6 and ...Bb4+.",
+    "arrows": [
+      "f2f3"
+    ]
+  }
+}

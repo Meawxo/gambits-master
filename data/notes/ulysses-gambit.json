@@ -1,0 +1,9 @@
+{
+  "rnbqkbnr/pp2pppp/2p5/6N1/3Pp3/8/PPP2PPP/RNBQKB1R b KQkq -": {
+    "line": "e4 c6 d4 d5 Nf3 dxe4 Ng5",
+    "text": "Ulysses Gambit: White gives e4 and sends the knight toward f7 and e4. 4...Nf6 and 4...Bf5 keep the pawn; after 4...Nf6 5.Bc4 Black plays ...e6 and ...Be7. White's compensation is thin.",
+    "arrows": [
+      "g8f6"
+    ]
+  }
+}

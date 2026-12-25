@@ -1,0 +1,9 @@
+{
+  "rnbqkbnr/pp3ppp/2p5/3pp3/2PP4/2N5/PP2PPPP/R1BQKBNR w KQkq -": {
+    "line": "d4 d5 c4 c6 Nc3 e5",
+    "text": "Winawer Countergambit: Black strikes with ...e5 at once. 4.cxd5 cxd5 5.e4 is the most forcing line, opening the centre while Black's king is still in the middle. After 4.dxe5 d4 5.Ne4 Qa5+ 6.Bd2 Qxe5 Black wins the pawn back.",
+    "arrows": [
+      "c4d5"
+    ]
+  }
+}

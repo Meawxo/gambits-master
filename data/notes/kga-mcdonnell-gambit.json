@@ -1,0 +1,9 @@
+{
+  "rnbqkbnr/pppp1p1p/8/8/2B1Ppp1/2N2N2/PPPP2PP/R1BQK2R b KQkq -": {
+    "line": "e4 e5 f4 exf4 Nf3 g5 Bc4 g4 Nc3",
+    "text": "McDonnell Gambit: like the Muzio, but White gives the knight with 5.Nc3 instead of castling. After 5...gxf3 6.Qxf3 White has the f-file and fast development. Black, a piece up, should develop quickly and offer queen trades.",
+    "arrows": [
+      "g4f3"
+    ]
+  }
+}

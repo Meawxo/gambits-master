@@ -1,0 +1,9 @@
+{
+  "rnbqkbnr/pp3ppp/4p3/2pp4/3PP3/5N2/PPP2PPP/RNBQKB1R w KQkq -": {
+    "line": "e4 c5 Nf3 e6 d4 d5",
+    "text": "Marshall Counterattack: Black strikes at the centre at once and usually ends up with an isolated pawn. A good simple line for White is 4.exd5 exd5 5.Bb5+ Bd7 6.Bxd7+ Nxd7 7.O-O. 4.dxc5 Bxc5 5.exd5 exd5 also leaves Black with an isolated d-pawn.",
+    "arrows": [
+      "e4d5"
+    ]
+  }
+}

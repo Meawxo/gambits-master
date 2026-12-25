@@ -1,0 +1,9 @@
+{
+  "rnb1kbnr/pppp1ppp/8/4P3/7q/8/PPP1PPPP/RNBQKBNR w KQkq -": {
+    "line": "d4 e5 dxe5 Qh4",
+    "text": "An early queen sortie, objectively bad. 3.Nf3 gains time, and after 3...Qb4+ 4.Bd2 Qxb2 5.Nc3 White develops with tempo against the queen. 3.g3 is also good.",
+    "arrows": [
+      "g1f3"
+    ]
+  }
+}

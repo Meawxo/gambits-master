@@ -1,0 +1,9 @@
+{
+  "rnbqkb1r/ppp1pppp/5n2/6B1/3Pp3/2N5/PPP2PPP/R2QKBNR b KQkq -": {
+    "line": "d4 d5 e4 dxe4 Nc3 Nf6 Bg5",
+    "text": "Blackmar-Diemer with 4.Bg5 instead of f3: White pins the knight and plays f3 later, or Nxe4. 4...Bf5 is the main reply; 5.f3 exf3 6.Nxf3 gives a BDG-style position with the bishop already on g5. 4...e6 5.Nxe4 leads to a quiet French-like game.",
+    "arrows": [
+      "c8f5"
+    ]
+  }
+}

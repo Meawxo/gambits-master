@@ -1,0 +1,9 @@
+{
+  "r1bqkbnr/pppp1ppp/8/4n3/3PP3/8/PPP2PPP/RNBQKB1R b KQkq -": {
+    "line": "e4 e5 Nf3 Nc6 Nxe5 Nxe5 d4",
+    "text": "Same idea as the Irish Gambit: White has given a knight for a pawn and the centre. After 4...Nc6 5.d5 Ne5 6.f4 Ng6 Black is a piece up; just develop and castle. 4...Ng6 is also fine.",
+    "arrows": [
+      "e5c6"
+    ]
+  }
+}

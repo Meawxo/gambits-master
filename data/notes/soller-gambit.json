@@ -1,0 +1,16 @@
+{
+  "rnbqkbnr/pppp2pp/5p2/4P3/8/8/PPP1PPPP/RNBQKBNR w KQkq -": {
+    "line": "d4 e5 dxe5 f6",
+    "text": "A rare Englund idea: Black offers a second pawn to open the f-file and develop fast. Simple and best is 3.exf6 Nxf6 4.Nf3: White is a clean pawn up, and Black's play with ...d5 and ...Bd6 is not quite enough.",
+    "arrows": [
+      "e5f6"
+    ]
+  },
+  "rnbqkb1r/pppp2pp/5n2/8/8/8/PPP1PPPP/RNBQKBNR w KQkq -": {
+    "line": "d4 e5 dxe5 f6 exf6 Nxf6",
+    "text": "Black has development for the pawn. Develop and castle: 4.Nf3 d5 5.Bg5 or 5.e3, then Bd3 and O-O. Watch the a7-g1 diagonal once Black plays ...Bc5.",
+    "arrows": [
+      "g1f3"
+    ]
+  }
+}

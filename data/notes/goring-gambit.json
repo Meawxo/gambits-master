@@ -1,0 +1,23 @@
+{
+  "r1bqkbnr/pppp1ppp/2n5/8/3pP3/2P2N2/PP3PPP/RNBQKB1R b KQkq -": {
+    "line": "e4 e5 Nf3 Nc6 d4 exd4 c3",
+    "text": "Like the Danish, but with Nf3 and ...Nc6 already in. Accepting with 4...dxc3 5.Nxc3 gives White a lead in development for one pawn; 5.Bc4 cxb2 6.Bxb2 gives two pawns for a big attack. The calm 4...d5 is the safest reply, and 4...Nf6 transposes to a Ponziani.",
+    "arrows": [
+      "d7d5"
+    ]
+  },
+  "r1bqkbnr/pppp1ppp/2n5/8/4P3/2N2N2/PP3PPP/R1BQKB1R b KQkq -": {
+    "line": "e4 e5 Nf3 Nc6 d4 exd4 c3 dxc3 Nxc3",
+    "text": "The one-pawn Göring. White wants Bc4, O-O, Qb3 and Nd5 against f7. Black's most reliable setup is 5...Bb4 6.Bc4 d6, pinning the knight and developing, or the solid 5...d6.",
+    "arrows": [
+      "f8b4"
+    ]
+  },
+  "r1bqkbnr/ppp2ppp/2n5/3p4/3pP3/2P2N2/PP3PPP/RNBQKB1R w KQkq -": {
+    "line": "e4 e5 Nf3 Nc6 d4 exd4 c3 d5",
+    "text": "Black returns the pawn to free the game. The main line is 5.exd5 Qxd5 6.cxd4, when White has an isolated d-pawn and Black has easy development; 6...Bg4 7.Be2 is about equal.",
+    "arrows": [
+      "e4d5"
+    ]
+  }
+}

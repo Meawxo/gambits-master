@@ -1,0 +1,23 @@
+{
+  "rnbqkbnr/pppp2pp/8/4pp2/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq -": {
+    "line": "e4 e5 Nf3 f5",
+    "text": "A sharp, objectively dubious gambit: a King's Gambit for Black, a tempo down. The strongest reply is 3.Nxe5; after 3...Qf6 4.d4 d6 5.Nc4 fxe4 6.Nc3 White is well placed. 3.exf5 e4 4.Ne5 and 3.Bc4 are also good.",
+    "arrows": [
+      "f3e5"
+    ]
+  },
+  "rnb1kbnr/pppp2pp/5q2/4Np2/4P3/8/PPPP1PPP/RNBQKB1R w KQkq -": {
+    "line": "e4 e5 Nf3 f5 Nxe5 Qf6",
+    "text": "Black hits the knight and eyes f2. The main line is 4.d4 d6 5.Nc4 fxe4 6.Nc3, when White develops with Ne3, Bc4 or d5, and Black's pawn on e4 becomes a target.",
+    "arrows": [
+      "d2d4"
+    ]
+  },
+  "rnbqkbnr/pppp2pp/8/5P2/4p3/5N2/PPPP1PPP/RNBQKB1R w KQkq -": {
+    "line": "e4 e5 Nf3 f5 exf5 e4",
+    "text": "Black pushes past the knight. 4.Ne5 is the most natural: the knight sits well and Qh5+ ideas appear. Black usually plays 4...Nf6 and tries to round up f5 later.",
+    "arrows": [
+      "f3e5"
+    ]
+  }
+}

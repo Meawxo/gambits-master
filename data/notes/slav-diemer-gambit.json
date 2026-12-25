@@ -1,0 +1,9 @@
+{
+  "rnbqkbnr/pp2pppp/2p5/3p4/2PPP3/8/PP3PPP/RNBQKBNR b KQkq -": {
+    "line": "d4 d5 c4 c6 e4",
+    "text": "Diemer Gambit against the Slav: White opens the centre at once. After 3...dxe4 4.Nc3 White aims for f3 or Bc4 with Blackmar-Diemer-style play; 4...e5 or 4...Nf6 5.f3 exf3 6.Nxf3 are typical. 3...e6 4.Nc3 transposes to the Semi-Slav Marshall Gambit.",
+    "arrows": [
+      "d5e4"
+    ]
+  }
+}

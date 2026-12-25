@@ -1,0 +1,16 @@
+{
+  "rnbqkbnr/pppp1ppp/8/4p3/5P2/8/PPPPP1PP/RNBQKBNR w KQkq -": {
+    "line": "f4 e5",
+    "text": "Black gives the e-pawn to open lines against White's loosened kingside. After 2.fxe5 d6 3.exd6 Bxd6 Black threatens ...Qh4+ and ...Bxg3+; the right defence is 4.Nf3, guarding h4. White can sidestep it all with 2.e4, a King's Gambit.",
+    "arrows": [
+      "f4e5"
+    ]
+  },
+  "rnbqk1nr/ppp2ppp/3b4/8/8/8/PPPPP1PP/RNBQKBNR w KQkq -": {
+    "line": "f4 e5 fxe5 d6 exd6 Bxd6",
+    "text": "The key moment. 4.Nf3 stops ...Qh4+. Then 4...g5 is the main line, aiming for ...g4; 4...Nf6 and 4...Nc6 develop. The trap: 4.Nc3?? Qh4+ 5.g3 Qxg3+ 6.hxg3 Bxg3#.",
+    "arrows": [
+      "g1f3"
+    ]
+  }
+}

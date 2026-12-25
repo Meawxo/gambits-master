@@ -1,0 +1,9 @@
+{
+  "rnbqkbnr/ppppp1pp/8/5p2/4P3/5N2/PPPP1PPP/RNBQKB1R b KQkq -": {
+    "line": "Nf3 f5 e4",
+    "text": "Lisitsyn Gambit, an anti-Dutch gambit. After 2...fxe4 3.Ng5 White hits e4; 3...Nf6 4.d3 exd3 5.Bxd3 gives quick play for the pawn. 3...e5 4.d3 is the sharp alternative.",
+    "arrows": [
+      "f5e4"
+    ]
+  }
+}

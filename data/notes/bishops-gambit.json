@@ -1,0 +1,10 @@
+{
+  "rnbqkbnr/pppp1ppp/8/8/2B1Pp2/8/PPPP2PP/RNBQK1NR b KQkq -": {
+    "line": "e4 e5 f4 exf4 Bc4",
+    "text": "King's Bishop's Gambit: White allows 3...Qh4+ 4.Kf1, losing castling but gaining time on the queen with Nf3 later. Black's best replies are 3...Nf6 and 3...d5, hitting e4 and opening lines. After 3...Qh4+ 4.Kf1 White develops with Nf3, d4 and Nc3.",
+    "arrows": [
+      "g8f6",
+      "d7d5"
+    ]
+  }
+}

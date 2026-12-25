@@ -1,0 +1,16 @@
+{
+  "rnbqkbnr/ppp2ppp/8/3pp3/4PP2/8/PPPP2PP/RNBQKBNR w KQkq -": {
+    "line": "e4 e5 f4 d5",
+    "text": "Black ignores the gambit and counterattacks in the centre. The main line today is 3.exd5 exf4, a Modern-style King's Gambit Accepted. The old 3.exd5 e4 is the true Falkbeer: Black gives a pawn for space and quick development. 3.Nf3 is a quiet alternative.",
+    "arrows": [
+      "e4d5"
+    ]
+  },
+  "rnbqkbnr/ppp2ppp/8/3P4/4pP2/8/PPPP2PP/RNBQKBNR w KQkq -": {
+    "line": "e4 e5 f4 d5 exd5 e4",
+    "text": "Falkbeer proper. 4.d3 is the main line: 4.d3 Nf6 5.dxe4 Nxe4 6.Nf3 Bc5 7.Qe2 Bf5. White pins the knight, Black defends it, and Black's active pieces make up for the pawn.",
+    "arrows": [
+      "d2d3"
+    ]
+  }
+}

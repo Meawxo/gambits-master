@@ -1,0 +1,24 @@
+{
+  "r1bqk1nr/pppp1ppp/2n5/2b1p3/1PB1P3/5N2/P1PP1PPP/RNBQK2R b KQkq -": {
+    "line": "e4 e5 Nf3 Nc6 Bc4 Bc5 b4",
+    "text": "White gives the b-pawn to gain time: after 4...Bxb4 5.c3 the bishop is hit and d4 follows, building a big centre with fast development. Black can also decline with 4...Bb6 and keep a solid game.",
+    "arrows": [
+      "c5b4"
+    ]
+  },
+  "r1bqk1nr/pppp1ppp/2n5/4p3/1bB1P3/2P2N2/P2P1PPP/RNBQK2R b KQkq -": {
+    "line": "e4 e5 Nf3 Nc6 Bc4 Bc5 b4 Bxb4 c3",
+    "text": "The bishop must move. 5...Ba5 is the main line and 5...Be7 the safest. After 5...Ba5 6.d4 Black can play 6...d6 or 6...exd4 7.O-O, but should develop rather than grab more pawns: White's lead in development is real.",
+    "arrows": [
+      "b4a5",
+      "b4e7"
+    ]
+  },
+  "r1bqk1nr/pppp1ppp/1bn5/4p3/1PB1P3/5N2/P1PP1PPP/RNBQK2R w KQkq -": {
+    "line": "e4 e5 Nf3 Nc6 Bc4 Bc5 b4 Bb6",
+    "text": "Evans Gambit Declined. White's main try is 5.a4, threatening a4-a5 to trap the bishop. Black answers 5...a6 or 5...a5, and after 5...a6 6.Nc3 play is about equal with no pawn given.",
+    "arrows": [
+      "a2a4"
+    ]
+  }
+}

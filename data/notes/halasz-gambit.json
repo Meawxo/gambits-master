@@ -1,0 +1,9 @@
+{
+  "rnbqkbnr/pp1ppppp/8/8/3pPP2/8/PPP3PP/RNBQKBNR b KQkq -": {
+    "line": "e4 c5 d4 cxd4 f4",
+    "text": "White plays f4 instead of c3, aiming for e5 and a kingside attack. It is rare and objectively harmless: Black can develop normally with 3...Nc6 4.Nf3 and then ...e5, ...d6 or ...Nf6. White's compensation for the pawn is small.",
+    "arrows": [
+      "b8c6"
+    ]
+  }
+}

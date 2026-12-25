@@ -1,0 +1,9 @@
+{
+  "rnbqkb1r/ppp1pppp/5n2/8/3P4/2N2Q2/PPP3PP/R1B1KBNR b KQkq -": {
+    "line": "d4 d5 e4 dxe4 Nc3 Nf6 f3 exf3 Qxf3",
+    "text": "Blackmar-Diemer with 5.Qxf3: the queen is active but exposed. Black can grab a second pawn with 5...Qxd4, though White gets a big lead in development after 6.Be3. The calmer 5...c6 or 5...e6 is simpler. 5...Bg4 is met by 6.Qxb7.",
+    "arrows": [
+      "d8d4"
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "rnbqkbnr/pppp2pp/5p2/4P3/8/8/PPPPP1PP/RNBQKBNR w KQkq -": {
+    "line": "f4 e5 fxe5 f6",
+    "text": "A From's Gambit with 2...f6: Black offers a second pawn for quick development. After 3.exf6 Nxf6 4.Nf3 White is a clean pawn up. Black's play on the f-file and with ...d5 and ...Bd6 is not enough if White develops carefully and keeps the h4-e1 diagonal covered.",
+    "arrows": [
+      "e5f6"
+    ]
+  }
+}

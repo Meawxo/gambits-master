@@ -1,0 +1,9 @@
+{
+  "rnbqkbnr/pppp1p1p/8/6p1/3PPp2/5N2/PPP3PP/RNBQKB1R b KQkq -": {
+    "line": "e4 e5 f4 exf4 Nf3 g5 d4",
+    "text": "White ignores the g-pawn and builds the centre. After 4...g4 White can play 5.Ne5, or give the knight with 5.Bxf4 gxf3 6.Qxf3 for a big lead in development on the f-file. Black should accept and develop quickly.",
+    "arrows": [
+      "g5g4"
+    ]
+  }
+}

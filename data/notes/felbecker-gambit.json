@@ -1,0 +1,9 @@
+{
+  "r1bqk1nr/pppp1ppp/2n5/2b1P3/8/5N2/PPP1PPPP/RNBQKB1R w KQkq -": {
+    "line": "d4 e5 dxe5 Nc6 Nf3 Bc5",
+    "text": "Englund Gambit, Felbecker: Black develops instead of regaining e5. 4.e3, 4.Nc3 and 4.Bf4 are all good; Black's usual plan is 4...Nge7 and ...Ng6 to win e5 back. White should keep the extra pawn simply: develop and castle.",
+    "arrows": [
+      "e2e3"
+    ]
+  }
+}

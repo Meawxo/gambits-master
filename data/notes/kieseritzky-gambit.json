@@ -1,0 +1,9 @@
+{
+  "rnbqkbnr/pppp1p1p/8/4N3/4PppP/8/PPPP2P1/RNBQKB1R b KQkq -": {
+    "line": "e4 e5 f4 exf4 Nf3 g5 h4 g4 Ne5",
+    "text": "Kieseritzky: the knight jumps to e5, eyeing g4 and f7. Main replies: 5...Nf6 (Berlin Defence, often with ...d5 next), 5...d6 6.Nxg4, and 5...h5. Black's extra pawn on f4 is hard to keep, and both sides need to know the theory.",
+    "arrows": [
+      "g8f6"
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "rnbqkb1r/ppp2ppp/4pn2/3P4/2P5/8/PP1P1PPP/RNBQKBNR w KQkq -": {
+    "line": "e4 d5 exd5 Nf6 c4 e6",
+    "text": "Icelandic Gambit. Black gives a pawn for quick development: after 4.dxe6 Bxe6 Black is ahead in development and White's d4 is hard to play, with ...Nc6, ...Bc5 and ...Qe7 to follow. White should develop fast with 5.Nf3, 5.d4 or 5.Nc3 and castle; the pawn is real, but so is Black's activity.",
+    "arrows": [
+      "d5e6"
+    ]
+  }
+}

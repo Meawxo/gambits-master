@@ -1,0 +1,16 @@
+{
+  "rnbqkbnr/pp1ppppp/8/2p5/1P2P3/8/P1PP1PPP/RNBQKBNR b KQkq -": {
+    "line": "e4 c5 b4",
+    "text": "White gives the b-pawn to pull Black's c-pawn away, then plays a3 or d4 for the centre. Accepting with 2...cxb4 is best; after 3.a3 Black can return the pawn with 3...d5 4.exd5 Qxd5 and stand well.",
+    "arrows": [
+      "c5b4"
+    ]
+  },
+  "rnbqkbnr/pp1ppppp/8/8/1p2P3/P7/2PP1PPP/RNBQKBNR b KQkq -": {
+    "line": "e4 c5 b4 cxb4 a3",
+    "text": "Marshall Variation. 3...d5 is the principled answer: after 4.exd5 Qxd5 the queen is active and White's queenside is weak. Taking again with 3...bxa3 gives White open lines after 4.Nxa3 or 4.Bxa3.",
+    "arrows": [
+      "d7d5"
+    ]
+  }
+}

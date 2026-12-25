@@ -1,0 +1,9 @@
+{
+  "rnbqkbnr/pppp1p1p/8/4N3/2B1Ppp1/8/PPPP2PP/RNBQK2R b KQkq -": {
+    "line": "e4 e5 f4 exf4 Nf3 g5 Bc4 g4 Ne5",
+    "text": "Salvio Gambit: White saves the knight but allows 5...Qh4+ 6.Kf1, and Black hits back with 6...Nh6 or 6...Nc6. Black's attack usually comes first; the line is considered dubious for White.",
+    "arrows": [
+      "d8h4"
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "rnbqk1nr/ppp2ppp/3b4/3Pp3/8/5N2/PPPP1PPP/RNBQKB1R w KQkq -": {
+    "line": "e4 e5 Nf3 d5 exd5 Bd6",
+    "text": "An Elephant Gambit where Black develops the bishop instead of regaining d5. White keeps a healthy extra pawn with 4.d4 e4 5.Ne5, or simply 4.Nc3 or 4.d3. Black's compensation is quick development (...Nf6, ...O-O) and pressure on h2.",
+    "arrows": [
+      "d2d4"
+    ]
+  }
+}

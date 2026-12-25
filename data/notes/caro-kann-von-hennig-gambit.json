@@ -1,0 +1,9 @@
+{
+  "rnbqkbnr/pp2pppp/2p5/8/2BPp3/2N5/PPP2PPP/R1BQK1NR b KQkq -": {
+    "line": "e4 c6 d4 d5 Nc3 dxe4 Bc4",
+    "text": "Von Hennig Gambit: White gives e4 to aim the bishop at f7 and plays f3 for open lines, like a Blackmar-Diemer. After 4...Nf6 5.f3 exf3 6.Nxf3 White has quick development for the pawn; 5...e3 returns it at once and is a safe choice.",
+    "arrows": [
+      "f2f3"
+    ]
+  }
+}

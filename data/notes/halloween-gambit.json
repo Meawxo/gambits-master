@@ -1,0 +1,17 @@
+{
+  "r1bqkb1r/pppp1ppp/2n2n2/4N3/4P3/2N5/PPPP1PPP/R1BQKB1R b KQkq -": {
+    "line": "e4 e5 Nf3 Nc6 Nc3 Nf6 Nxe5",
+    "text": "White gives a whole knight for the centre: after 4...Nxe5 5.d4 the pawns chase Black's knights with d5, f4 and e5. It is unsound, and calm defence wins. 5...Ng6 6.e5 Ng8 is a known way to keep the piece; then Black must untangle carefully.",
+    "arrows": [
+      "c6e5"
+    ]
+  },
+  "r1bqkb1r/pppp1ppp/5n2/4n3/3PP3/2N5/PPP2PPP/R1BQKB1R b KQkq -": {
+    "line": "e4 e5 Nf3 Nc6 Nc3 Nf6 Nxe5 Nxe5 d4",
+    "text": "Black chooses a square for the knight; 5...Ng6 and 5...Nc6 are the main moves. After 5...Nc6 6.d5 Ne5 7.f4 Ng6 8.e5 Ng8 White has lots of space but Black is a piece up. Develop with ...Bc5 or ...Bb4 and ...d6, then give back material if needed to finish development.",
+    "arrows": [
+      "e5g6",
+      "e5c6"
+    ]
+  }
+}

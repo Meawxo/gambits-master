@@ -1,0 +1,16 @@
+{
+  "rnbqkbnr/ppp2ppp/8/3P4/4p3/5N2/PPPP1PPP/RNBQKB1R w KQkq -": {
+    "line": "e4 e5 Nf3 d5 exd5 e4",
+    "text": "An Elephant Gambit where Black pushes 3...e4 instead of taking back. 4.Qe2 is the critical reply: it pins the pawn, and after 4...Nf6 5.d3 White opens the centre and stays a pawn up. 4.Nd4 Qxd5 and 4.Ng1 Qxd5 are also common; Black regains the pawn but is behind in development.",
+    "arrows": [
+      "d1e2"
+    ]
+  },
+  "rnbqkbnr/ppp2ppp/8/3P4/4p3/5N2/PPPPQPPP/RNB1KB1R b KQkq -": {
+    "line": "e4 e5 Nf3 d5 exd5 e4 Qe2",
+    "text": "Black must deal with the pin on the e-file. 4...Nf6 is natural, and 4...Qe7 keeps the pawn defended. White follows with d3 or Nd4 and Nc3, opening the centre while Black's king is still in the middle.",
+    "arrows": [
+      "g8f6"
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "rnbqkb1r/p2ppppp/5n2/1ppP4/2P5/8/PP2PPPP/RNBQKBNR w KQkq -": {
+    "line": "d4 Nf6 c4 c5 d5 b5",
+    "text": "Black gives a queenside pawn for long-term pressure on the a- and b-files. After 4.cxb5 a6 5.bxa6 Bxa6 6.Nc3 d6 Black plays ...g6, ...Bg7, ...O-O and doubles rooks on the open files; the pressure often lasts into the endgame. 4.Nf3 and 4.a4 decline.",
+    "arrows": [
+      "c4b5"
+    ]
+  },
+  "rnbqkb1r/3ppppp/p4n2/1PpP4/8/8/PP2PPPP/RNBQKBNR w KQkq -": {
+    "line": "d4 Nf6 c4 c5 d5 b5 cxb5 a6",
+    "text": "White can take again with 5.bxa6, the main line, or return the pawn: 5.b6 keeps files closed, and 5.e3 or 5.f3 are solid. Against 5.bxa6 Bxa6 Black gets the full Benko setup.",
+    "arrows": [
+      "b5a6"
+    ]
+  }
+}

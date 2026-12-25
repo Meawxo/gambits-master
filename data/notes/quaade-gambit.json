@@ -1,0 +1,9 @@
+{
+  "rnbqkbnr/pppp1p1p/8/6p1/4Pp2/2N2N2/PPPP2PP/R1BQKB1R b KQkq -": {
+    "line": "e4 e5 f4 exf4 Nf3 g5 Nc3",
+    "text": "Quaade Gambit: White develops the knight and lets ...g4 hit f3. After 4...g4 5.Ne5 Qh4+ 6.g3 fxg3 Black's attack is dangerous for White. 4...Bg7 is the calm, safe choice.",
+    "arrows": [
+      "f8g7"
+    ]
+  }
+}

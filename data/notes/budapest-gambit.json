@@ -1,0 +1,17 @@
+{
+  "rnbqkb1r/pppp1ppp/5n2/4p3/2PP4/8/PP2PPPP/RNBQKBNR w KQkq -": {
+    "line": "d4 Nf6 c4 e5",
+    "text": "Black gives e5 to develop fast and win it back. After 3.dxe5 Ng4 the knight hits e5, and Black regains the pawn with ...Nc6 and ...Qe7 unless White gives it back. 3...Ne4 (Fajarowicz) is riskier. Declining with 3.d5 or 3.Nf3 is also fine.",
+    "arrows": [
+      "d4e5"
+    ]
+  },
+  "rnbqkb1r/pppp1ppp/8/4P3/2P3n1/8/PP2PPPP/RNBQKBNR w KQkq -": {
+    "line": "d4 Nf6 c4 e5 dxe5 Ng4",
+    "text": "Main lines: 4.Bf4 Nc6 5.Nf3 Bb4+ and 4.Nf3 Bc5 5.e3 Nc6. Black wins e5 back in most lines. The trap to know: 4.Bf4 Nc6 5.Nf3 Bb4+ 6.Nbd2 Qe7 7.a3 Ngxe5 8.axb4?? Nd3#, because the e2 pawn is pinned.",
+    "arrows": [
+      "c1f4",
+      "g1f3"
+    ]
+  }
+}

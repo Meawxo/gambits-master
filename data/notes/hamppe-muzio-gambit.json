@@ -1,0 +1,9 @@
+{
+  "r1bqkbnr/pppp1p1p/2n5/8/2B1Ppp1/2N2N2/PPPP2PP/R1BQ1RK1 b kq -": {
+    "line": "e4 e5 Nc3 Nc6 f4 exf4 Nf3 g5 Bc4 g4 O-O",
+    "text": "A Vienna version of the Muzio: White gives the f3 knight for development and the f-file. After 6...gxf3 7.Qxf3 White's pieces head for f7. Black should develop and look for a queen trade; with careful defence the extra piece tells.",
+    "arrows": [
+      "g4f3"
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "rnbqkbnr/ppp1pppp/8/3p4/6P1/8/PPPPPPBP/RNBQK1NR b KQkq -": {
+    "line": "g4 d5 Bg2",
+    "text": "Grob Gambit: White offers the g-pawn so the g2 bishop can hit b7 after c4. After 2...Bxg4 3.c4 c6 4.cxd5 cxd5 5.Qb3 White gains time on b7 and d5. Black's safest replies are 2...c6, keeping d5 strong, or 2...Bxg4 followed by ...c6.",
+    "arrows": [
+      "c8g4",
+      "c7c6"
+    ]
+  },
+  "rn1qkbnr/ppp1pppp/8/3p4/2P3b1/8/PP1PPPBP/RNBQK1NR b KQkq -": {
+    "line": "g4 d5 Bg2 Bxg4 c4",
+    "text": "White hits d5 at once. 3...c6 keeps the centre, but after 4.cxd5 cxd5 5.Qb3 both b7 and d5 are attacked and Black needs accurate play. 3...e6 is a solid alternative.",
+    "arrows": [
+      "c7c6"
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "rnbqkbnr/pppp1p1p/8/8/2BPPpp1/5N2/PPP3PP/RNBQK2R b KQkq -": {
+    "line": "e4 e5 f4 exf4 Nf3 g5 Bc4 g4 d4",
+    "text": "Ghulam Kassim Gambit, a Muzio cousin: White plays 5.d4 and gives the knight after 5...gxf3 6.Qxf3, getting a big centre and the f-file. Black is a full piece up and should develop quickly, returning a pawn if needed to defuse the attack.",
+    "arrows": [
+      "g4f3"
+    ]
+  }
+}
