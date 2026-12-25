@@ -64,7 +64,7 @@ Hand-written notes go in `data/notes/<id>.json`, keyed by FEN, so a script run n
 - [x] `CREDITS.md` complete
 
 ## Phase 5: Deeper notes ✅ (done 2026-12-25)
-- [x] Most-played gambits 16–45 (by game count): 3–6 notes each for the top 15, 2–4 for the next 15, placed on the most-played positions in each tree that had no note
+- [x] The 30 most-played of the 60 gambits that had short notes: 3–6 notes each for the top 15, 2–4 for the next 15, placed on the most-played positions in each tree that had no note
 - [x] Urusov, Jerome, Mason-Keres: one more note each (their trees are larger through transpositions)
 - [x] The other 27 rare gambits keep 1 note: most of their trees are under 25 positions, so the root note covers what users see
 - Every move written in the new text is checked by `src/notes.test.ts`
