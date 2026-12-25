@@ -74,6 +74,7 @@ Hand-written notes go in `data/notes/<id>.json`, keyed by FEN, so a script run n
 - [x] Dark three-column layout: gambit list (left), board with win-rate bar from game stats, not an engine (middle), coach notes bubble, move list and book moves (right)
 - [x] White/Black/All side filter; flip-board button; picker shows "seen N" instead of a ✓ that looked like a selection mark
 - [x] Plan filters: castling (0-0-0 / 0-0) and material given. `scripts/summarize.js` writes `data/gambit-traits.json` via `gambitTraits` (castling chance = move shares followed through the tree as probabilities; material = deficit still standing at the end of the most-played line). Cut-offs: 0-0-0 ≥ 5% of games, 0-0 ≥ 20%
+- [x] Review-style arrows (thick semi-transparent orange, L-shaped for knights) and Celtic pieces (MIT; Chess.com's Neo set is proprietary, CLAUDE.md rule 2). Sprite built by `scripts/build-piece-sprite.js` from raw files in `data/raw/pieces/celtic/`
 - [ ] Notes for the 24 new gambits
 - [ ] User test pass and fixes
 

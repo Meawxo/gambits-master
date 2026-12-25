@@ -3,7 +3,7 @@ import "cm-chessboard/assets/extensions/markers/markers.css";
 import "cm-chessboard/assets/extensions/promotion-dialog/promotion-dialog.css";
 import "cm-chessboard/assets/extensions/arrows/arrows.css";
 import "./style.css";
-import piecesUrl from "cm-chessboard/assets/pieces/standard.svg?url";
+import piecesUrl from "./assets/pieces/celtic.svg?url";
 import markersUrl from "cm-chessboard/assets/extensions/markers/markers.svg?url";
 import arrowsUrl from "cm-chessboard/assets/extensions/arrows/arrows.svg?url";
 import { Chessboard, FEN, INPUT_EVENT_TYPE, COLOR } from "cm-chessboard";
