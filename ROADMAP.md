@@ -1,6 +1,6 @@
 # Roadmap
 
-Status: Phase 4 done except the first deploy (push to GitHub; Pages workflow is ready). See README.md for the idea and CLAUDE.md for the rules.
+Status: v1 released (Phase 4 done) at https://meawxo.github.io/gambits-master/
 
 ## Phase 0: Decisions and setup ✅ (done 2026-12-25)
 - [x] `git init` (branch `main`), `.gitignore` excludes `data/raw/`
@@ -60,7 +60,7 @@ Hand-written notes go in `data/notes/<id>.json`, keyed by FEN, so a script run n
 ## Phase 4: Offline and release (v1)
 - [x] PWA: `public/manifest.webmanifest` + `public/icon.svg`; `scripts/build-sw.js` runs after `vite build` and writes `dist/sw.js`, which precaches every file in `dist/` (app shell + all 75 gambit chunks). The cache name is a content hash, so a new build replaces the old cache
 - [x] Test with no network: headless Chromium, one online visit, then offline reload opens gambits from cache (found and fixed: hosts send `Vary: Origin`, so the cache lookup uses `ignoreVary`)
-- [ ] Static hosting: the build is ready for any static host (relative paths via `--base=./`, deploy steps in README.md). Host: GitHub Pages via `.github/workflows/deploy.yml` (builds, tests and deploys on push to `main`). Still to do: create the GitHub repo, push, and set Pages source to "GitHub Actions"
+- [x] Static hosting: GitHub Pages at https://meawxo.github.io/gambits-master/ via `.github/workflows/deploy.yml` (tests, builds and deploys on every push to `main`). Offline check passed on the live site
 - [x] `CREDITS.md` complete
 
 ## Later (after v1)
